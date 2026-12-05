@@ -1,0 +1,61 @@
+product_id,product_name,category,list_price_gbp,supplier_id,active
+P001,Laptops Model 01,Laptops,611.34,S01,True
+P002,Laptops Model 02,Laptops,384.09,S01,True
+P003,Laptops Model 03,Laptops,578.79,S01,True
+P004,Laptops Model 04,Laptops,847.76,S01,True
+P005,Laptops Model 05,Laptops,522.04,S01,True
+P006,Laptops Model 06,Laptops,365.86,S02,True
+P007,Laptops Model 07,Laptops,715.15,S02,True
+P008,Laptops Model 08,Laptops,918.98,S02,True
+P009,Laptops Model 09,Laptops,915.47,S02,True
+P010,Laptops Model 10,Laptops,479.45,S02,True
+P011,Laptops Model 11,Laptops,375.99,S03,True
+P012,Laptops Model 12,Laptops,923.71,S03,True
+P013,Smartphones Model 13,Smartphones & Tablets,593.43,S03,True
+P014,Smartphones Model 14,Smartphones & Tablets,267.85,S03,True
+P015,Smartphones Model 15,Smartphones & Tablets,489.75,S03,True
+P016,Smartphones Model 16,Smartphones & Tablets,235.01,S04,True
+P017,Smartphones Model 17,Smartphones & Tablets,581.56,S04,True
+P018,Smartphones Model 18,Smartphones & Tablets,281.77,S04,True
+P019,Smartphones Model 19,Smartphones & Tablets,252.54,S04,True
+P020,Smartphones Model 20,Smartphones & Tablets,384.06,S04,True
+P021,Smartphones Model 21,Smartphones & Tablets,686.53,S05,True
+P022,Smartphones Model 22,Smartphones & Tablets,605.78,S05,True
+P023,Smartphones Model 23,Smartphones & Tablets,384.96,S05,True
+P024,Smartphones Model 24,Smartphones & Tablets,439.28,S05,True
+P025,Headphones Model 25,Headphones & Accessories,73.58,S05,True
+P026,Headphones Model 26,Headphones & Accessories,94.09,S06,True
+P027,Headphones Model 27,Headphones & Accessories,71.69,S06,True
+P028,Headphones Model 28,Headphones & Accessories,108.33,S06,True
+P029,Headphones Model 29,Headphones & Accessories,64.61,S06,True
+P030,Headphones Model 30,Headphones & Accessories,110.35,S06,True
+P031,Headphones Model 31,Headphones & Accessories,80.64,S07,True
+P032,Headphones Model 32,Headphones & Accessories,48.24,S07,True
+P033,Headphones Model 33,Headphones & Accessories,96.58,S07,True
+P034,Headphones Model 34,Headphones & Accessories,63.16,S07,True
+P035,Headphones Model 35,Headphones & Accessories,67.89,S07,True
+P036,Headphones Model 36,Headphones & Accessories,79.79,S08,True
+P037,Gaming Model 37,Gaming Equipment,309.71,S08,True
+P038,Gaming Model 38,Gaming Equipment,416.78,S08,True
+P039,Gaming Model 39,Gaming Equipment,311.41,S08,True
+P040,Gaming Model 40,Gaming Equipment,380.66,S08,True
+P041,Gaming Model 41,Gaming Equipment,400.86,S09,True
+P042,Gaming Model 42,Gaming Equipment,202.39,S09,True
+P043,Gaming Model 43,Gaming Equipment,209.25,S09,True
+P044,Gaming Model 44,Gaming Equipment,356.58,S09,True
+P045,Gaming Model 45,Gaming Equipment,284.13,S09,True
+P046,Gaming Model 46,Gaming Equipment,296.94,S10,True
+P047,Gaming Model 47,Gaming Equipment,256.95,S10,True
+P048,Gaming Model 48,Gaming Equipment,385.89,S10,True
+P049,Smart Model 49,Smart Home,138.95,S10,True
+P050,Smart Model 50,Smart Home,79.69,S10,True
+P051,Smart Model 51,Smart Home,94.39,S11,True
+P052,Smart Model 52,Smart Home,139.55,S11,True
+P053,Smart Model 53,Smart Home,182.46,S11,True
+P054,Smart Model 54,Smart Home,129.82,S11,True
+P055,Smart Model 55,Smart Home,137.19,S11,True
+P056,Smart Model 56,Smart Home,115.55,S12,True
+P057,Smart Model 57,Smart Home,64.85,S12,True
+P058,Smart Model 58,Smart Home,113.65,S12,True
+P059,Smart Model 59,Smart Home,162.06,S12,True
+P060,Smart Model 60,Smart Home,93.72,S12,True

@@ -1,0 +1,3001 @@
+customer_id,registration_date,region,acquisition_channel,customer_segment
+C00001,2024-05-16,London,Direct,Standard
+C00002,2024-06-29,London,Paid Social,Standard
+C00003,2024-01-07,North West,Email,Standard
+C00004,2024-09-24,South West,Paid Search,Standard
+C00005,2025-10-02,London,Paid Social,Standard
+C00006,2025-06-26,London,Email,Standard
+C00007,2024-01-19,London,Organic Search,Standard
+C00008,2025-07-28,United Kingdom,Email,Standard
+C00009,2024-08-11,North West,Affiliate,Standard
+C00010,2024-12-06,North East,Organic Search,Premium
+C00011,2025-04-25,London,Affiliate,Premium
+C00012,2024-05-21,London,Paid Social,Premium
+C00013,2024-07-04,North East,Paid Search,Premium
+C00014,2025-11-03,London,Paid Search,Standard
+C00015,2024-04-14,U.K.,Organic Search,Standard
+C00016,2025-10-04,Scotland,Paid Social,Premium
+C00017,2025-08-16,North West,Affiliate,Standard
+C00018,2025-07-06,Scotland,Affiliate,Standard
+C00019,2024-02-01,South East,Email,Standard
+C00020,2024-07-06,North East,Direct,Standard
+C00021,2025-06-22,Midlands,Paid Social,Standard
+C00022,2024-06-14,South East,Affiliate,Standard
+C00023,2025-05-20,Wales,Organic Search,Premium
+C00024,2024-06-10,London,Direct,Standard
+C00025,2024-09-02,London,Organic Search,Standard
+C00026,2024-08-29,South East,Paid Search,Standard
+C00027,2025-06-04,London,Direct,Standard
+C00028,2024-10-23,South West,Email,Premium
+C00029,2025-05-30,Midlands,Paid Social,Premium
+C00030,2025-07-07,London,Organic Search,Premium
+C00031,2025-06-14,Midlands,Affiliate,Standard
+C00032,2025-10-13,London,Affiliate,Standard
+C00033,2024-03-23,South West,Paid Social,Business
+C00034,2025-02-25,Scotland,Paid Social,Premium
+C00035,2024-01-23,London,Organic Search,Standard
+C00036,2025-07-28,Midlands,Organic Search,Standard
+C00037,2024-06-23,Midlands,Paid Social,Premium
+C00038,2025-07-18,London,Paid Social,Standard
+C00039,2024-08-10,South East,Paid Social,Standard
+C00040,2025-01-17,North West,Email,Standard
+C00041,2024-08-05,South East,Email,Standard
+C00042,2024-08-13,London,Paid Search,Business
+C00043,2025-09-04,North West,Email,Standard
+C00044,2025-04-04,Scotland,Direct,Business
+C00045,2024-06-21,North East,Affiliate,Standard
+C00046,2024-12-31,South West,Organic Search,Standard
+C00047,2024-07-25,South West,Paid Search,Standard
+C00048,2025-04-11,North West,Direct,Premium
+C00049,2024-05-01,Midlands,Organic Search,Premium
+C00050,2024-08-16,London,Organic Search,Standard
+C00051,2024-08-09,London,Paid Social,Standard
+C00052,2024-03-18,South West,Paid Social,Standard
+C00053,2024-08-24,South East,Affiliate,Business
+C00054,2024-01-10,South West,Affiliate,Standard
+C00055,2024-07-25,Midlands,Affiliate,Standard
+C00056,2024-10-03,North West,Paid Social,Standard
+C00057,2025-02-16,South East,Paid Search,Standard
+C00058,2024-10-09,Scotland,Email,Standard
+C00059,2025-07-13,South East,Direct,Standard
+C00060,2025-01-24,North West,Paid Search,Premium
+C00061,2024-01-21,Midlands,Paid Search,Standard
+C00062,2024-10-27,North West,Affiliate,Standard
+C00063,2025-07-05,London,Direct,Standard
+C00064,2025-04-29,North East,Organic Search,Standard
+C00065,2025-05-07,London,Paid Search,Standard
+C00066,2024-01-30,Midlands,Affiliate,Premium
+C00067,2025-05-02,Scotland,Email,Standard
+C00068,2025-04-17,North East,Paid Social,Standard
+C00069,2025-06-13,Scotland,Paid Search,Premium
+C00070,2024-05-04,London,Direct,Standard
+C00071,2025-03-31,South West,Affiliate,Standard
+C00072,2025-09-25,North East,Email,Standard
+C00073,2025-11-15,South East,Paid Social,Standard
+C00074,2024-12-05,South East,Organic Search,Standard
+C00075,2024-03-25,North West,Paid Search,Premium
+C00076,2024-01-07,South East,Organic Search,Standard
+C00077,2025-05-03,Midlands,Organic Search,Standard
+C00078,2025-01-29,Wales,Paid Search,Standard
+C00079,2025-09-08,London,Paid Search,Standard
+C00080,2024-09-25,South East,Email,Standard
+C00081,2025-03-04,London,Paid Social,Business
+C00082,2025-02-08,South West,Affiliate,Premium
+C00083,2025-09-15,South East,Paid Social,Standard
+C00084,2024-12-06,Wales,Paid Search,Premium
+C00085,2025-09-04,London,Organic Search,Premium
+C00086,2025-02-25,London,Paid Search,Standard
+C00087,2025-03-18,Midlands,Direct,Business
+C00088,2024-06-18,London,Paid Search,Premium
+C00089,2025-04-23,North West,Paid Social,Premium
+C00090,2024-10-15,Scotland,Direct,Standard
+C00091,2024-08-06,London,Email,Premium
+C00092,2024-01-29,Midlands,Paid Social,Standard
+C00093,2025-03-15,Midlands,Organic Search,Standard
+C00094,2024-01-20,South East,Organic Search,Standard
+C00095,2025-03-08,South East,Paid Search,Standard
+C00096,2024-01-25,London,Organic Search,Premium
+C00097,2025-06-09,South East,Email,Standard
+C00098,2025-05-20,North West,Direct,Standard
+C00099,2024-11-02,South East,Email,Standard
+C00100,2025-03-13,London,Paid Social,Standard
+C00101,2025-01-28,North West,Direct,Standard
+C00102,2024-07-18,Midlands,Email,Standard
+C00103,2024-03-04,South East,Paid Social,Business
+C00104,2024-08-28,London,Email,Standard
+C00105,2025-08-03,North West,Affiliate,Standard
+C00106,2024-09-14,North East,Paid Search,Standard
+C00107,2024-07-23,North East,Organic Search,Standard
+C00108,2024-08-23,South East,Paid Social,Standard
+C00109,2024-02-25,Midlands,Affiliate,Standard
+C00110,2024-10-02,Scotland,Paid Social,Standard
+C00111,2025-01-01,North West,Paid Social,Standard
+C00112,2025-10-19,South West,Paid Search,Premium
+C00113,2025-03-12,North East,Paid Search,Standard
+C00114,2025-01-16,Scotland,Affiliate,Standard
+C00115,2025-05-11,London,Affiliate,Standard
+C00116,2024-06-30,South East,Email,Standard
+C00117,2024-12-23,South West,Organic Search,Standard
+C00118,2025-03-25,London,Organic Search,Standard
+C00119,2024-05-19,South East,Paid Search,Standard
+C00120,2025-04-16,London,Direct,Premium
+C00121,2024-01-30,South West,Paid Social,Business
+C00122,2024-08-23,South West,Direct,Standard
+C00123,2024-03-05,Midlands,Email,Premium
+C00124,2025-10-18,North West,Organic Search,Standard
+C00125,2025-04-23,South East,Paid Search,Standard
+C00126,2025-01-09,Wales,Direct,Standard
+C00127,2025-11-08,South East,Paid Social,Standard
+C00128,2025-06-10,Midlands,Organic Search,Standard
+C00129,2024-09-01,South East,Direct,Standard
+C00130,2024-07-27,Scotland,Paid Search,Standard
+C00131,2025-11-06,London,Paid Search,Standard
+C00132,2025-05-15,Midlands,Organic Search,Business
+C00133,2025-07-04,Midlands,Email,Premium
+C00134,2024-08-25,Midlands,Paid Search,Standard
+C00135,2025-01-06,Midlands,Paid Social,Standard
+C00136,2024-05-21,Midlands,Paid Social,Standard
+C00137,2024-03-12,London,Paid Social,Standard
+C00138,2024-02-07,Scotland,Paid Search,Standard
+C00139,2024-04-03,North East,Organic Search,Standard
+C00140,2024-02-13,North West,Affiliate,Premium
+C00141,2024-12-12,North West,Paid Social,Standard
+C00142,2025-10-29,Midlands,Paid Search,Premium
+C00143,2025-10-19,South East,Organic Search,Business
+C00144,2025-09-28,North East,Paid Search,Standard
+C00145,2024-06-24,Scotland,Email,Standard
+C00146,2024-01-29,London,Paid Social,Premium
+C00147,2025-07-29,South West,Paid Search,Standard
+C00148,2025-05-24,Midlands,Paid Search,Standard
+C00149,2025-02-01,Wales,Organic Search,Standard
+C00150,2025-02-03,London,Paid Search,Standard
+C00151,2024-05-25,London,Organic Search,Standard
+C00152,2024-06-09,London,Paid Search,Standard
+C00153,2024-09-23,Midlands,Direct,Premium
+C00154,2024-04-27,North West,Paid Social,Standard
+C00155,2025-05-25,London,Paid Search,Premium
+C00156,2024-05-17,London,Organic Search,Standard
+C00157,2024-03-06,London,Paid Search,Standard
+C00158,2025-07-30,London,Paid Social,Standard
+C00159,2025-07-30,London,Paid Social,Standard
+C00160,2024-11-16,South West,Paid Search,Standard
+C00161,2024-05-24,Wales,Direct,Standard
+C00162,2025-07-06,London,Affiliate,Business
+C00163,2024-08-21,Scotland,Affiliate,Premium
+C00164,2024-06-23,South East,Paid Social,Standard
+C00165,2025-08-13,North East,Paid Search,Standard
+C00166,2024-12-21,Midlands,Affiliate,Standard
+C00167,2025-07-27,South East,Direct,Standard
+C00168,2024-01-06,Midlands,Organic Search,Standard
+C00169,2024-12-16,South East,Paid Social,Standard
+C00170,2025-02-14,South West,Email,Standard
+C00171,2024-01-20,South East,Paid Search,Standard
+C00172,2025-01-09,Wales,Paid Search,Standard
+C00173,2024-05-27,South East,Paid Social,Standard
+C00174,2025-06-16,Wales,Direct,Standard
+C00175,2024-08-16,North West,Direct,Standard
+C00176,2024-03-29,Wales,Organic Search,Business
+C00177,2024-06-12,North West,Paid Search,Premium
+C00178,2025-02-06,South East,Direct,Standard
+C00179,2024-02-27,London,Affiliate,Standard
+C00180,2025-08-13,North West,Email,Premium
+C00181,2024-04-17,London,Paid Search,Standard
+C00182,2024-06-20,London,Paid Search,Premium
+C00183,2025-08-12,South East,Organic Search,Standard
+C00184,2024-01-24,South West,Email,Standard
+C00185,2024-04-25,North West,Paid Search,Standard
+C00186,2024-09-07,Scotland,Organic Search,Standard
+C00187,2024-05-28,Midlands,Email,Business
+C00188,2025-10-18,London,Affiliate,Standard
+C00189,2024-04-09,London,Paid Search,Standard
+C00190,2025-03-01,South East,Paid Search,Standard
+C00191,2024-01-16,South East,Email,Standard
+C00192,2024-03-23,North West,Affiliate,Standard
+C00193,2025-01-23,Midlands,Email,Standard
+C00194,2025-05-22,South West,Paid Search,Standard
+C00195,2025-04-22,North East,Email,Standard
+C00196,2025-07-16,London,Email,Standard
+C00197,2025-04-01,South East,Paid Social,Standard
+C00198,2025-07-20,North West,Paid Social,Standard
+C00199,2024-04-09,London,Paid Search,Standard
+C00200,2025-07-05,London,Email,Standard
+C00201,2025-08-24,London,Email,Standard
+C00202,2025-11-05,London,Email,Standard
+C00203,2025-03-06,London,Affiliate,Standard
+C00204,2025-04-26,Midlands,Organic Search,Premium
+C00205,2025-05-09,North West,Paid Search,Premium
+C00206,2024-02-25,South West,Paid Social,Standard
+C00207,2025-04-10,North East,Direct,Premium
+C00208,2025-06-23,South West,Paid Social,Standard
+C00209,2024-12-03,South East,Paid Search,Standard
+C00210,2025-01-05,North East,Direct,Standard
+C00211,2025-11-12,North West,Affiliate,Standard
+C00212,2025-03-17,North East,Organic Search,Premium
+C00213,2024-01-29,Scotland,Paid Search,Standard
+C00214,2025-11-06,London,Organic Search,Standard
+C00215,2024-08-07,South East,Paid Social,Standard
+C00216,2024-12-01,South East,Organic Search,Standard
+C00217,2025-03-03,North West,Paid Search,Premium
+C00218,2024-03-07,South East,Affiliate,Standard
+C00219,2024-12-15,London,Organic Search,Standard
+C00220,2025-03-18,Scotland,Organic Search,Standard
+C00221,2024-03-24,South East,Paid Social,Premium
+C00222,2025-11-16,Midlands,Paid Social,Standard
+C00223,2025-05-18,London,Paid Search,Standard
+C00224,2024-01-12,Scotland,Paid Search,Standard
+C00225,2024-08-22,London,Organic Search,Standard
+C00226,2025-03-20,South East,Organic Search,Standard
+C00227,2024-02-09,South East,Paid Social,Premium
+C00228,2025-02-08,Scotland,Organic Search,Standard
+C00229,2024-10-18,London,Email,Standard
+C00230,2024-02-25,South East,Paid Social,Standard
+C00231,2024-03-21,South East,Direct,Standard
+C00232,2024-10-09,South East,Organic Search,Premium
+C00233,2025-05-28,Midlands,Organic Search,Standard
+C00234,2025-04-06,Midlands,Direct,Standard
+C00235,2025-03-13,Wales,Affiliate,Premium
+C00236,2025-07-14,South East,Paid Social,Standard
+C00237,2025-09-18,Scotland,Email,Standard
+C00238,2024-12-21,Midlands,Paid Social,Standard
+C00239,2024-04-02,London,Organic Search,Business
+C00240,2024-07-07,South East,Organic Search,Standard
+C00241,2025-06-19,North East,Direct,Standard
+C00242,2025-10-16,London,Affiliate,Premium
+C00243,2024-02-17,Wales,Organic Search,Premium
+C00244,2025-02-13,Midlands,Organic Search,Standard
+C00245,2024-02-28,South East,Affiliate,Premium
+C00246,2024-03-18,South East,Affiliate,Standard
+C00247,2024-09-02,North West,Paid Social,Standard
+C00248,2024-08-07,North West,Organic Search,Premium
+C00249,2025-05-09,South East,Paid Social,Premium
+C00250,2025-04-14,North West,Paid Social,Standard
+C00251,2025-05-06,Scotland,Direct,Standard
+C00252,2025-09-25,London,Paid Social,Standard
+C00253,2024-02-27,South West,Email,Premium
+C00254,2024-08-22,Scotland,Affiliate,Standard
+C00255,2024-02-03,Midlands,Paid Search,Standard
+C00256,2025-10-13,North East,Affiliate,Standard
+C00257,2024-02-19,Scotland,Affiliate,Standard
+C00258,2024-08-11,London,Paid Social,Standard
+C00259,2024-11-26,North West,Organic Search,Business
+C00260,2024-05-22,London,Organic Search,Standard
+C00261,2025-08-24,North West,Paid Search,Standard
+C00262,2025-08-03,South West,Direct,Standard
+C00263,2024-01-23,North East,Paid Search,Standard
+C00264,2025-02-03,South East,Direct,Premium
+C00265,2025-04-03,South East,Email,Standard
+C00266,2024-06-15,South East,Organic Search,Standard
+C00267,2024-03-01,Scotland,Affiliate,Premium
+C00268,2024-01-26,North East,Email,Standard
+C00269,2025-02-02,Midlands,Affiliate,Standard
+C00270,2025-03-17,South East,Paid Search,Standard
+C00271,2025-06-13,Scotland,Paid Search,Standard
+C00272,2025-03-07,South East,Email,Premium
+C00273,2024-01-13,London,Organic Search,Premium
+C00274,2025-11-12,South East,Organic Search,Standard
+C00275,2024-01-22,Scotland,Email,Standard
+C00276,2024-07-31,South East,Paid Search,Standard
+C00277,2025-10-26,South East,Paid Search,Standard
+C00278,2024-11-07,North West,Organic Search,Business
+C00279,2024-11-26,Scotland,Organic Search,Standard
+C00280,2025-04-07,South West,Organic Search,Standard
+C00281,2024-06-26,Midlands,Direct,Standard
+C00282,2025-10-26,Wales,Organic Search,Standard
+C00283,2025-02-11,Midlands,Paid Social,Standard
+C00284,2025-01-06,London,Paid Search,Business
+C00285,2025-10-07,London,Direct,Standard
+C00286,2025-06-22,North East,Affiliate,Premium
+C00287,2024-07-18,South East,Affiliate,Standard
+C00288,2025-03-04,London,Paid Search,Standard
+C00289,2024-12-27,North East,Paid Search,Standard
+C00290,2024-06-05,Scotland,Email,Standard
+C00291,2024-03-02,North East,Paid Search,Standard
+C00292,2024-08-21,South West,Email,Standard
+C00293,2025-02-22,London,Direct,Standard
+C00294,2024-08-19,North West,Organic Search,Standard
+C00295,2024-04-28,North West,Organic Search,Standard
+C00296,2024-07-03,Scotland,Affiliate,Premium
+C00297,2024-01-14,North East,Paid Search,Business
+C00298,2024-05-20,Midlands,Organic Search,Standard
+C00299,2024-02-22,Midlands,Affiliate,Premium
+C00300,2025-09-22,South East,Direct,Standard
+C00301,2024-05-13,Midlands,Affiliate,Standard
+C00302,2024-02-29,North West,Organic Search,Standard
+C00303,2025-11-19,South East,Direct,Premium
+C00304,2025-10-23,South East,Affiliate,Standard
+C00305,2025-11-07,Scotland,Direct,Standard
+C00306,2025-01-23,South East,Email,Standard
+C00307,2025-02-11,South West,Paid Search,Standard
+C00308,2025-03-23,North West,Paid Search,Standard
+C00309,2024-06-03,South West,Organic Search,Premium
+C00310,2025-04-07,Midlands,Email,Standard
+C00311,2024-02-12,London,Email,Premium
+C00312,2024-03-10,London,Direct,Standard
+C00313,2024-11-22,South East,Organic Search,Standard
+C00314,2024-10-13,Midlands,Paid Social,Standard
+C00315,2025-04-10,South East,Paid Search,Standard
+C00316,2024-09-23,North West,Organic Search,Premium
+C00317,2024-10-07,London,Paid Search,Standard
+C00318,2025-02-22,Midlands,Direct,Premium
+C00319,2025-07-26,South East,Direct,Standard
+C00320,2024-01-14,South East,Email,Standard
+C00321,2025-07-25,South West,Organic Search,Standard
+C00322,2024-02-27,South West,Affiliate,Premium
+C00323,2024-11-27,Scotland,Paid Search,Standard
+C00324,2025-08-21,London,Paid Search,Standard
+C00325,2025-11-02,London,Paid Social,Standard
+C00326,2024-03-22,Midlands,Organic Search,Standard
+C00327,2025-07-05,London,Paid Search,Standard
+C00328,2024-10-01,London,Paid Social,Standard
+C00329,2024-02-20,London,Email,Standard
+C00330,2025-02-17,Scotland,Paid Search,Standard
+C00331,2024-11-16,South East,Direct,Standard
+C00332,2024-11-14,Scotland,Paid Search,Standard
+C00333,2024-01-01,Scotland,Affiliate,Standard
+C00334,2024-08-06,North West,Affiliate,Standard
+C00335,2025-01-07,Wales,Email,Premium
+C00336,2025-02-26,London,Direct,Standard
+C00337,2024-10-01,London,Affiliate,Premium
+C00338,2025-07-10,North East,Paid Search,Premium
+C00339,2024-07-19,London,Paid Search,Standard
+C00340,2024-01-31,Midlands,Direct,Standard
+C00341,2025-01-01,South East,Paid Search,Premium
+C00342,2024-03-25,North West,Organic Search,Standard
+C00343,2024-09-13,Midlands,Paid Search,Standard
+C00344,2025-10-21,Scotland,Email,Premium
+C00345,2025-03-12,London,Organic Search,Standard
+C00346,2024-04-23,South East,Direct,Standard
+C00347,2025-11-09,South West,Organic Search,Standard
+C00348,2025-03-24,London,Direct,Standard
+C00349,2024-05-31,North West,Paid Social,Standard
+C00350,2024-01-11,Midlands,Direct,Standard
+C00351,2025-09-04,London,Direct,Standard
+C00352,2024-08-12,North East,Paid Search,Standard
+C00353,2025-06-11,London,Email,Standard
+C00354,2024-09-25,South East,Paid Search,Premium
+C00355,2024-04-17,London,Affiliate,Standard
+C00356,2025-02-21,Scotland,Email,Standard
+C00357,2025-08-31,South East,Organic Search,Standard
+C00358,2024-06-28,Wales,Affiliate,Standard
+C00359,2024-01-22,South East,Paid Search,Standard
+C00360,2025-03-05,North East,Direct,Standard
+C00361,2025-03-18,South East,Direct,Standard
+C00362,2025-04-24,Wales,Paid Search,Standard
+C00363,2025-02-05,North West,Paid Social,Business
+C00364,2024-09-05,London,Paid Social,Premium
+C00365,2024-03-08,London,Paid Social,Standard
+C00366,2024-06-02,Scotland,Email,Business
+C00367,2024-04-26,North West,Organic Search,Standard
+C00368,2024-02-08,Scotland,Paid Social,Standard
+C00369,2025-08-20,Scotland,Email,Standard
+C00370,2025-03-10,Midlands,Direct,Standard
+C00371,2025-01-19,North East,Paid Social,Standard
+C00372,2025-06-13,North West,Paid Search,Standard
+C00373,2024-03-20,South West,Email,Premium
+C00374,2025-10-11,London,Email,Business
+C00375,2025-04-11,Midlands,Paid Social,Standard
+C00376,2025-11-11,South East,Email,Standard
+C00377,2024-04-21,Wales,Paid Search,Standard
+C00378,2024-06-04,Midlands,Direct,Standard
+C00379,2025-02-12,London,Paid Search,Standard
+C00380,2024-12-28,Scotland,Organic Search,Standard
+C00381,2025-02-09,London,Organic Search,Premium
+C00382,2025-01-23,Midlands,Paid Social,Premium
+C00383,2025-05-22,South East,Organic Search,Standard
+C00384,2025-06-11,Scotland,Email,Standard
+C00385,2024-06-27,Midlands,Email,Premium
+C00386,2024-01-14,Scotland,Paid Search,Standard
+C00387,2024-10-15,London,Paid Social,Standard
+C00388,2025-06-06,Scotland,Paid Search,Standard
+C00389,2024-09-04,South West,Organic Search,Standard
+C00390,2024-02-10,South East,Organic Search,Premium
+C00391,2024-10-30,London,Affiliate,Standard
+C00392,2025-08-20,Scotland,Paid Search,Standard
+C00393,2025-10-29,South East,Paid Social,Business
+C00394,2025-07-18,North West,Affiliate,Standard
+C00395,2024-08-11,Scotland,Affiliate,Business
+C00396,2025-07-26,South East,Direct,Premium
+C00397,2024-11-22,London,Paid Search,Standard
+C00398,2025-11-01,South West,Paid Search,Standard
+C00399,2025-03-01,South East,Paid Search,Premium
+C00400,2024-02-15,London,Affiliate,Standard
+C00401,2024-12-30,Midlands,Organic Search,Standard
+C00402,2024-05-24,South East,Email,Standard
+C00403,2025-01-11,North West,Organic Search,Standard
+C00404,2025-02-19,Midlands,Direct,Standard
+C00405,2024-12-30,South East,Paid Search,Premium
+C00406,2024-06-23,Midlands,Affiliate,Standard
+C00407,2025-09-11,London,Paid Search,Standard
+C00408,2024-08-31,South East,Organic Search,Standard
+C00409,2024-08-07,Wales,Organic Search,Standard
+C00410,2025-06-01,South West,Paid Social,Standard
+C00411,2024-08-31,Midlands,Direct,Business
+C00412,2025-09-03,London,Email,Premium
+C00413,2024-05-11,South West,Direct,Premium
+C00414,2025-01-23,North West,Organic Search,Premium
+C00415,2024-02-22,North West,Email,Premium
+C00416,2024-09-07,London,Paid Search,Standard
+C00417,2024-01-24,London,Affiliate,Premium
+C00418,2024-09-25,South East,Direct,Standard
+C00419,2024-02-04,South East,Email,Standard
+C00420,2025-10-04,Midlands,Direct,Standard
+C00421,2024-04-28,London,Paid Social,Standard
+C00422,2025-06-01,London,Affiliate,Standard
+C00423,2024-01-20,London,Organic Search,Standard
+C00424,2024-08-08,North West,Email,Standard
+C00425,2025-03-19,Midlands,Paid Search,Standard
+C00426,2025-02-04,London,Paid Social,Standard
+C00427,2025-07-02,Midlands,Affiliate,Premium
+C00428,2025-04-04,London,Paid Social,Standard
+C00429,2024-11-22,North West,Paid Search,Standard
+C00430,2024-10-02,North West,Organic Search,Standard
+C00431,2024-03-27,South East,Affiliate,Standard
+C00432,2025-08-24,South West,Paid Search,Premium
+C00433,2025-03-27,London,Paid Search,Standard
+C00434,2024-04-15,Midlands,Paid Search,Premium
+C00435,2025-10-16,Scotland,Affiliate,Standard
+C00436,2024-06-24,Midlands,Organic Search,Premium
+C00437,2025-11-03,London,Organic Search,Premium
+C00438,2024-01-04,Wales,Paid Search,Standard
+C00439,2024-12-27,North West,Affiliate,Standard
+C00440,2024-09-23,Scotland,Affiliate,Standard
+C00441,2025-01-16,Scotland,Paid Search,Standard
+C00442,2024-01-08,London,Email,Standard
+C00443,2024-11-14,North West,Paid Search,Standard
+C00444,2024-11-12,Midlands,Email,Business
+C00445,2025-07-30,Wales,Paid Social,Standard
+C00446,2025-10-10,London,Paid Social,Standard
+C00447,2024-10-26,Scotland,Organic Search,Standard
+C00448,2025-04-21,North West,Organic Search,Premium
+C00449,2024-02-21,South East,Paid Social,Standard
+C00450,2024-11-27,South East,Affiliate,Standard
+C00451,2025-03-20,Midlands,Affiliate,Standard
+C00452,2024-11-14,South East,Paid Search,Standard
+C00453,2025-06-07,Midlands,Paid Social,Standard
+C00454,2025-07-21,South West,Organic Search,Standard
+C00455,2025-06-26,Scotland,Paid Social,Standard
+C00456,2024-10-03,North West,Direct,Standard
+C00457,2024-01-10,London,Paid Search,Premium
+C00458,2024-07-22,North West,Organic Search,Standard
+C00459,2024-03-11,South East,Organic Search,Standard
+C00460,2025-09-09,North West,Email,Standard
+C00461,2024-02-05,South East,Paid Search,Standard
+C00462,2025-02-04,Midlands,Organic Search,Standard
+C00463,2024-01-08,London,Organic Search,Standard
+C00464,2025-06-28,Midlands,Paid Search,Premium
+C00465,2024-10-23,London,Paid Social,Standard
+C00466,2025-09-11,North West,Affiliate,Premium
+C00467,2025-10-26,Midlands,Direct,Business
+C00468,2025-03-09,Midlands,Paid Search,Business
+C00469,2025-09-17,Midlands,Organic Search,Standard
+C00470,2024-12-22,South West,Organic Search,Standard
+C00471,2024-01-12,North West,Paid Search,Standard
+C00472,2025-06-03,Midlands,Organic Search,Standard
+C00473,2024-11-26,Midlands,Paid Social,Standard
+C00474,2025-09-13,London,Direct,Standard
+C00475,2025-08-16,Midlands,Paid Social,Standard
+C00476,2025-08-08,North West,Organic Search,Standard
+C00477,2024-03-16,London,Paid Social,Standard
+C00478,2025-06-02,Scotland,Paid Social,Standard
+C00479,2024-11-11,South East,Affiliate,Standard
+C00480,2024-02-15,South East,Paid Search,Standard
+C00481,2024-12-12,London,Direct,Standard
+C00482,2024-12-14,London,Paid Search,Standard
+C00483,2024-06-02,London,Affiliate,Standard
+C00484,2025-11-19,South West,Paid Social,Standard
+C00485,2024-02-09,Wales,Paid Social,Standard
+C00486,2025-05-02,Midlands,Email,Premium
+C00487,2024-01-20,London,Affiliate,Standard
+C00488,2024-12-29,South East,Affiliate,Premium
+C00489,2024-07-02,South East,Paid Social,Standard
+C00490,2025-03-15,North West,Organic Search,Standard
+C00491,2025-07-22,South West,Paid Search,Standard
+C00492,2025-09-20,North West,Paid Search,Premium
+C00493,2024-06-23,London,Direct,Standard
+C00494,2025-03-01,North West,Paid Search,Standard
+C00495,2024-01-18,London,Affiliate,Premium
+C00496,2025-11-20,Scotland,Paid Social,Standard
+C00497,2025-03-18,Scotland,Paid Search,Standard
+C00498,2025-05-23,United Kingdom,Affiliate,Standard
+C00499,2024-03-05,North West,Organic Search,Standard
+C00500,2025-04-01,Midlands,Email,Standard
+C00501,2025-07-28,Midlands,Paid Search,Standard
+C00502,2025-07-25,London,Paid Search,Standard
+C00503,2024-04-17,South West,Affiliate,Standard
+C00504,2025-07-26,North East,Paid Search,Standard
+C00505,2025-03-18,Scotland,Affiliate,Standard
+C00506,2025-07-27,London,Direct,Standard
+C00507,2024-01-12,London,Affiliate,Premium
+C00508,2024-11-06,South East,Direct,Premium
+C00509,2025-01-03,South West,Direct,Premium
+C00510,2025-05-10,North East,Affiliate,Premium
+C00511,2025-11-08,South East,Paid Search,Standard
+C00512,2025-05-02,London,Direct,Standard
+C00513,2024-02-16,South East,Paid Social,Standard
+C00514,2024-10-19,Midlands,Direct,Standard
+C00515,2024-08-26,London,Paid Social,Business
+C00516,2024-01-22,London,Organic Search,Premium
+C00517,2025-09-24,South West,Affiliate,Standard
+C00518,2024-09-03,London,Paid Search,Premium
+C00519,2025-10-20,North West,Direct,Standard
+C00520,2024-12-17,Midlands,Organic Search,Standard
+C00521,2025-04-27,South West,Email,Business
+C00522,2024-07-22,London,Organic Search,Standard
+C00523,2025-04-11,Midlands,Affiliate,Standard
+C00524,2024-01-08,South West,Organic Search,Business
+C00525,2025-08-09,Midlands,Direct,Premium
+C00526,2025-10-10,North West,Paid Search,Premium
+C00527,2024-11-21,South East,Paid Search,Standard
+C00528,2024-08-05,Scotland,Affiliate,Standard
+C00529,2025-01-31,South East,Organic Search,Standard
+C00530,2025-06-15,Midlands,Organic Search,Premium
+C00531,2024-12-30,Wales,Paid Search,Standard
+C00532,2025-07-15,Wales,Affiliate,Standard
+C00533,2024-12-28,North East,Paid Search,Standard
+C00534,2024-08-06,North West,Paid Social,Standard
+C00535,2025-09-14,South East,Direct,Premium
+C00536,2024-01-12,South East,Direct,Standard
+C00537,2025-04-20,South East,Organic Search,Standard
+C00538,2025-03-21,North West,Paid Social,Standard
+C00539,2025-07-01,Midlands,Organic Search,Standard
+C00540,2024-02-17,South West,Organic Search,Standard
+C00541,2025-01-08,London,Paid Search,Business
+C00542,2025-11-20,South West,Affiliate,Standard
+C00543,2024-01-16,Midlands,Paid Social,Premium
+C00544,2025-11-01,North East,Organic Search,Premium
+C00545,2024-08-18,South East,Organic Search,Standard
+C00546,2025-10-15,Scotland,Paid Search,Standard
+C00547,2024-02-07,Scotland,Affiliate,Premium
+C00548,2025-01-07,North East,Organic Search,Standard
+C00549,2025-05-18,London,Paid Social,Standard
+C00550,2025-04-09,South West,Email,Standard
+C00551,2024-12-02,South East,Paid Social,Premium
+C00552,2024-07-18,South West,Direct,Standard
+C00553,2025-09-19,Wales,Paid Search,Standard
+C00554,2025-02-28,North West,Direct,Standard
+C00555,2025-09-20,South East,Email,Standard
+C00556,2024-11-08,Scotland,Affiliate,Standard
+C00557,2024-05-21,Scotland,Email,Standard
+C00558,2024-11-29,North East,Organic Search,Standard
+C00559,2024-08-12,North West,Paid Search,Business
+C00560,2024-02-07,Midlands,Paid Social,Premium
+C00561,2025-03-04,North West,Organic Search,Standard
+C00562,2025-07-15,London,Organic Search,Standard
+C00563,2024-09-12,Wales,Paid Social,Standard
+C00564,2024-01-02,South East,Paid Search,Standard
+C00565,2025-03-11,Scotland,Paid Social,Standard
+C00566,2025-06-10,Midlands,Paid Search,Standard
+C00567,2024-12-14,South West,Affiliate,Standard
+C00568,2025-05-22,London,Paid Search,Premium
+C00569,2025-07-22,North West,Email,Standard
+C00570,2024-06-19,London,Affiliate,Standard
+C00571,2024-02-11,London,Paid Search,Premium
+C00572,2024-01-14,North West,Direct,Standard
+C00573,2025-04-25,Midlands,Paid Social,Business
+C00574,2025-02-14,Midlands,Paid Social,Standard
+C00575,2025-11-02,South East,Affiliate,Standard
+C00576,2024-01-18,North East,Paid Social,Business
+C00577,2025-01-28,South East,Affiliate,Standard
+C00578,2025-05-24,South East,Paid Search,Standard
+C00579,2025-02-12,North East,Paid Search,Standard
+C00580,2024-05-04,Wales,Organic Search,Standard
+C00581,2025-10-09,Scotland,Paid Search,Premium
+C00582,2025-10-23,North West,Affiliate,Standard
+C00583,2025-05-24,North West,Organic Search,Standard
+C00584,2024-04-30,Midlands,Paid Search,Standard
+C00585,2025-01-28,South East,Paid Search,Premium
+C00586,2024-10-13,Scotland,Email,Premium
+C00587,2025-03-05,North West,Organic Search,Standard
+C00588,2024-05-18,North West,Paid Social,Standard
+C00589,2024-12-20,Scotland,Direct,Premium
+C00590,2024-09-21,Scotland,Paid Social,Standard
+C00591,2025-09-11,London,Direct,Standard
+C00592,2024-10-16,North West,Direct,Standard
+C00593,2025-05-23,London,Paid Social,Standard
+C00594,2024-07-12,Midlands,Paid Search,Standard
+C00595,2025-07-24,London,Email,Standard
+C00596,2025-10-23,North East,Organic Search,Standard
+C00597,2025-07-15,London,Email,Standard
+C00598,2025-03-09,London,Affiliate,Standard
+C00599,2025-08-12,South East,Direct,Standard
+C00600,2024-05-23,North East,Direct,Standard
+C00601,2024-07-12,Scotland,Paid Social,Premium
+C00602,2024-06-09,London,Direct,Standard
+C00603,2025-11-02,London,Affiliate,Premium
+C00604,2025-10-09,South East,Paid Search,Standard
+C00605,2024-07-22,South West,Direct,Business
+C00606,2024-05-08,North West,Paid Social,Standard
+C00607,2025-10-12,South West,Affiliate,Standard
+C00608,2025-04-17,London,Direct,Premium
+C00609,2025-05-26,South West,Affiliate,Standard
+C00610,2025-05-09,London,Paid Search,Standard
+C00611,2025-10-11,South West,Organic Search,Standard
+C00612,2025-10-08,South East,Direct,Standard
+C00613,2024-12-19,South West,Paid Social,Premium
+C00614,2025-09-20,South West,Paid Social,Standard
+C00615,2024-08-01,North West,Email,Premium
+C00616,2025-10-14,North East,Paid Social,Standard
+C00617,2024-12-21,South East,Paid Social,Premium
+C00618,2025-04-28,South East,Email,Standard
+C00619,2024-06-25,South West,Paid Search,Premium
+C00620,2025-10-23,South East,Affiliate,Standard
+C00621,2024-12-22,South West,Paid Social,Standard
+C00622,2024-06-20,London,Organic Search,Standard
+C00623,2024-10-22,South West,Paid Search,Premium
+C00624,2024-09-28,South East,Organic Search,Premium
+C00625,2024-08-29,Midlands,Paid Social,Premium
+C00626,2024-02-09,London,Direct,Standard
+C00627,2025-09-09,Wales,Paid Search,Premium
+C00628,2024-10-29,London,Paid Social,Standard
+C00629,2024-08-28,South East,Affiliate,Premium
+C00630,2025-04-18,North West,Paid Search,Standard
+C00631,2025-06-06,London,Paid Search,Standard
+C00632,2025-09-28,Wales,Direct,Standard
+C00633,2024-04-30,Midlands,Email,Standard
+C00634,2024-02-02,South East,Paid Social,Standard
+C00635,2024-12-25,South East,Organic Search,Standard
+C00636,2024-06-27,Scotland,Email,Premium
+C00637,2025-09-15,South East,Organic Search,Premium
+C00638,2024-11-27,South East,Paid Social,Standard
+C00639,2025-08-24,South East,Email,Standard
+C00640,2025-02-19,Scotland,Affiliate,Standard
+C00641,2024-04-02,North West,Organic Search,Standard
+C00642,2025-10-09,London,Email,Business
+C00643,2025-03-20,North East,Paid Social,Standard
+C00644,2025-10-05,North East,Paid Search,Standard
+C00645,2025-05-17,South West,Affiliate,Standard
+C00646,2024-03-26,South East,Paid Social,Standard
+C00647,2024-08-06,South East,Organic Search,Standard
+C00648,2024-12-10,London,Organic Search,Premium
+C00649,2024-06-30,Midlands,Direct,Standard
+C00650,2024-01-02,South West,Paid Social,Standard
+C00651,2025-05-26,London,Email,Premium
+C00652,2024-09-28,South East,Paid Social,Standard
+C00653,2025-05-10,London,Email,Standard
+C00654,2024-09-03,North West,Direct,Standard
+C00655,2025-07-24,North West,Affiliate,Standard
+C00656,2024-08-08,London,Paid Social,Premium
+C00657,2024-09-21,South West,Email,Standard
+C00658,2024-06-04,North West,Organic Search,Standard
+C00659,2025-06-24,London,Paid Search,Standard
+C00660,2024-02-17,North West,Organic Search,Premium
+C00661,2025-03-30,London,Organic Search,Standard
+C00662,2024-08-29,London,Organic Search,Premium
+C00663,2024-06-19,South East,Paid Social,Standard
+C00664,2025-10-10,London,Direct,Standard
+C00665,2025-02-05,South East,Affiliate,Premium
+C00666,2024-12-01,Scotland,Paid Search,Premium
+C00667,2025-05-09,North West,Paid Search,Standard
+C00668,2024-07-18,Midlands,Paid Search,Premium
+C00669,2025-10-18,South East,Affiliate,Standard
+C00670,2025-01-30,Wales,Direct,Premium
+C00671,2024-01-21,London,Paid Search,Standard
+C00672,2025-09-25,Midlands,Organic Search,Standard
+C00673,2025-02-22,Midlands,Organic Search,Standard
+C00674,2025-06-25,London,Paid Social,Standard
+C00675,2025-01-13,Scotland,Email,Standard
+C00676,2024-03-14,Midlands,Organic Search,Business
+C00677,2024-08-09,Midlands,Paid Search,Standard
+C00678,2024-04-26,Scotland,Paid Search,Standard
+C00679,2024-04-14,Midlands,Email,Premium
+C00680,2025-10-01,South West,Paid Social,Standard
+C00681,2024-02-10,South East,Organic Search,Premium
+C00682,2024-07-10,North West,Organic Search,Standard
+C00683,2024-08-22,South West,Organic Search,Premium
+C00684,2024-09-26,South East,Affiliate,Standard
+C00685,2024-02-11,Midlands,Paid Search,Premium
+C00686,2025-10-20,South East,Paid Social,Standard
+C00687,2025-02-02,London,Paid Search,Standard
+C00688,2025-08-22,North West,Affiliate,Standard
+C00689,2025-08-08,London,Organic Search,Standard
+C00690,2025-08-05,South East,Paid Social,Standard
+C00691,2025-11-09,North West,Email,Standard
+C00692,2025-05-20,Midlands,Paid Social,Business
+C00693,2024-04-01,South East,Paid Search,Standard
+C00694,2025-05-17,South East,Organic Search,Premium
+C00695,2024-10-22,South West,Email,Standard
+C00696,2025-03-28,North West,Affiliate,Standard
+C00697,2025-09-07,Scotland,Organic Search,Premium
+C00698,2025-01-05,North West,Paid Search,Standard
+C00699,2025-06-13,Midlands,Paid Search,Premium
+C00700,2024-04-02,North East,Paid Social,Standard
+C00701,2024-02-02,Midlands,Organic Search,Standard
+C00702,2025-01-20,Midlands,Organic Search,Standard
+C00703,2024-05-10,London,Organic Search,Standard
+C00704,2025-10-04,Midlands,Direct,Premium
+C00705,2024-11-20,Midlands,Affiliate,Standard
+C00706,2025-05-15,London,Paid Search,Premium
+C00707,2025-10-16,London,Direct,Premium
+C00708,2024-01-03,Wales,Paid Search,Standard
+C00709,2025-07-28,Wales,Direct,Standard
+C00710,2025-05-22,South West,Paid Search,Standard
+C00711,2025-03-18,South East,Paid Social,Standard
+C00712,2025-11-08,North West,Paid Search,Standard
+C00713,2025-01-07,North West,Paid Search,Premium
+C00714,2024-02-07,South East,Email,Business
+C00715,2024-03-12,South West,Paid Search,Business
+C00716,2025-01-19,Wales,Paid Search,Standard
+C00717,2024-08-19,South East,Paid Social,Standard
+C00718,2025-09-17,North West,Paid Social,Standard
+C00719,2025-06-23,South East,Affiliate,Standard
+C00720,2024-05-29,Wales,Paid Search,Standard
+C00721,2025-08-21,South West,Email,Standard
+C00722,2024-12-20,North West,Direct,Standard
+C00723,2025-10-24,North West,Paid Search,Standard
+C00724,2025-04-30,North West,Organic Search,Standard
+C00725,2024-08-16,North West,Organic Search,Standard
+C00726,2024-05-30,London,Affiliate,Standard
+C00727,2025-11-03,South East,Organic Search,Premium
+C00728,2025-08-18,London,Paid Search,Standard
+C00729,2025-09-11,North West,Paid Social,Premium
+C00730,2024-05-15,Midlands,Organic Search,Premium
+C00731,2025-03-18,London,Affiliate,Standard
+C00732,2024-05-31,South East,Paid Search,Business
+C00733,2024-04-19,London,Paid Search,Standard
+C00734,2025-06-07,London,Email,Premium
+C00735,2025-07-26,North West,Email,Standard
+C00736,2025-06-07,Wales,Email,Standard
+C00737,2024-01-18,London,Paid Social,Premium
+C00738,2025-03-29,South West,Paid Social,Premium
+C00739,2024-02-07,Wales,Direct,Premium
+C00740,2024-08-25,North East,Organic Search,Standard
+C00741,2025-04-14,Scotland,Paid Search,Business
+C00742,2024-06-14,Wales,Email,Standard
+C00743,2025-07-23,London,Direct,Standard
+C00744,2025-05-16,South East,Organic Search,Premium
+C00745,2024-11-29,North West,Paid Search,Premium
+C00746,2025-01-07,South West,Paid Social,Standard
+C00747,2024-06-11,London,Email,Standard
+C00748,2024-12-05,Scotland,Paid Search,Standard
+C00749,2025-10-19,North West,Organic Search,Standard
+C00750,2025-02-21,North West,Affiliate,Premium
+C00751,2024-06-07,London,Organic Search,Standard
+C00752,2024-09-19,Wales,Paid Social,Standard
+C00753,2025-07-31,North East,Organic Search,Standard
+C00754,2024-02-10,London,Paid Search,Standard
+C00755,2025-08-18,South West,Affiliate,Premium
+C00756,2025-06-14,South West,Direct,Standard
+C00757,2024-04-02,North West,Paid Search,Standard
+C00758,2024-04-20,London,Organic Search,Standard
+C00759,2024-10-28,North West,Paid Social,Standard
+C00760,2024-09-21,South East,Organic Search,Standard
+C00761,2025-01-01,North West,Organic Search,Standard
+C00762,2024-07-26,North East,Paid Search,Standard
+C00763,2024-12-21,Midlands,Paid Search,Standard
+C00764,2024-08-31,London,Email,Premium
+C00765,2025-02-23,South East,Affiliate,Business
+C00766,2024-09-30,London,Organic Search,Standard
+C00767,2025-09-20,London,Direct,Standard
+C00768,2024-08-23,South East,Paid Search,Standard
+C00769,2025-01-05,London,Paid Search,Standard
+C00770,2025-11-07,Wales,Affiliate,Premium
+C00771,2024-08-16,Midlands,Paid Social,Standard
+C00772,2024-07-24,North West,Affiliate,Premium
+C00773,2024-04-14,North West,Affiliate,Standard
+C00774,2024-08-10,North West,Direct,Standard
+C00775,2024-06-28,North West,Paid Social,Standard
+C00776,2024-07-11,London,Paid Social,Business
+C00777,2024-10-02,South East,Paid Social,Standard
+C00778,2025-01-14,South East,Direct,Standard
+C00779,2024-12-04,North East,Email,Premium
+C00780,2025-05-26,South West,Affiliate,Standard
+C00781,2024-11-05,North West,Direct,Premium
+C00782,2024-10-29,Wales,Affiliate,Business
+C00783,2024-02-28,South East,Affiliate,Premium
+C00784,2024-03-14,North East,Organic Search,Premium
+C00785,2024-03-29,South East,Direct,Standard
+C00786,2025-06-25,London,Affiliate,Standard
+C00787,2025-09-22,London,Organic Search,Standard
+C00788,2025-03-28,North West,Email,Standard
+C00789,2024-11-09,Scotland,Email,Standard
+C00790,2025-11-08,North East,Organic Search,Standard
+C00791,2024-08-23,South West,Direct,Standard
+C00792,2025-11-17,Wales,Organic Search,Standard
+C00793,2024-08-19,South East,Paid Search,Standard
+C00794,2025-06-23,South East,Paid Social,Standard
+C00795,2024-11-11,North West,Paid Search,Premium
+C00796,2024-01-01,South East,Direct,Premium
+C00797,2024-12-24,London,Paid Search,Standard
+C00798,2024-11-25,Midlands,Paid Search,Standard
+C00799,2024-12-11,Scotland,Direct,Standard
+C00800,2025-10-05,South East,Paid Search,Standard
+C00801,2025-08-24,London,Paid Search,Standard
+C00802,2025-03-08,Wales,Paid Social,Standard
+C00803,2025-07-20,South East,Organic Search,Standard
+C00804,2025-05-02,South West,Paid Search,Standard
+C00805,2025-03-22,Wales,Affiliate,Standard
+C00806,2024-04-17,South East,Paid Search,Standard
+C00807,2025-02-05,North West,Email,Standard
+C00808,2024-06-03,London,Paid Social,Premium
+C00809,2025-01-31,Midlands,Paid Social,Standard
+C00810,2025-08-04,London,Paid Search,Standard
+C00811,2024-01-28,South East,Organic Search,Standard
+C00812,2025-10-29,North West,Affiliate,Standard
+C00813,2025-07-11,North West,Paid Social,Premium
+C00814,2025-10-30,London,Organic Search,Standard
+C00815,2025-04-06,London,Paid Search,Premium
+C00816,2024-10-15,North West,Direct,Standard
+C00817,2025-06-30,North West,Email,Premium
+C00818,2024-09-02,North West,Paid Search,Standard
+C00819,2025-06-30,Midlands,Paid Search,Premium
+C00820,2024-11-08,London,Email,Premium
+C00821,2024-02-02,Scotland,Paid Social,Standard
+C00822,2024-10-22,Scotland,Direct,Standard
+C00823,2024-09-14,Midlands,Email,Standard
+C00824,2024-06-27,South East,Organic Search,Standard
+C00825,2025-09-26,South East,Paid Social,Standard
+C00826,2025-06-18,South East,Direct,Standard
+C00827,2024-08-20,Midlands,Paid Search,Standard
+C00828,2024-07-22,South West,Affiliate,Standard
+C00829,2024-09-13,Scotland,Organic Search,Standard
+C00830,2024-08-24,London,Affiliate,Standard
+C00831,2025-04-07,South East,Email,Standard
+C00832,2025-07-25,Midlands,Paid Search,Standard
+C00833,2024-10-29,Wales,Paid Social,Premium
+C00834,2024-12-18,South West,Direct,Standard
+C00835,2024-02-27,North West,Affiliate,Standard
+C00836,2025-06-23,North East,Email,Standard
+C00837,2024-09-10,Midlands,Affiliate,Standard
+C00838,2024-06-19,Midlands,Organic Search,Standard
+C00839,2024-06-27,South West,Paid Search,Premium
+C00840,2025-10-25,South East,Affiliate,Standard
+C00841,2024-07-24,Scotland,Email,Standard
+C00842,2025-01-08,North West,Paid Search,Standard
+C00843,2025-07-29,London,Email,Standard
+C00844,2025-10-06,Midlands,Email,Standard
+C00845,2025-10-18,South East,Organic Search,Standard
+C00846,2025-11-02,North West,Paid Social,Standard
+C00847,2024-06-24,South West,Organic Search,Premium
+C00848,2024-12-30,North East,Direct,Standard
+C00849,2025-08-30,London,Paid Social,Standard
+C00850,2024-02-25,Scotland,Affiliate,Standard
+C00851,2024-02-29,Midlands,Paid Search,Standard
+C00852,2024-06-17,North West,Paid Social,Standard
+C00853,2024-07-31,South East,Paid Social,Standard
+C00854,2025-04-13,London,Organic Search,Standard
+C00855,2024-09-07,Midlands,Organic Search,Standard
+C00856,2024-04-25,South West,Paid Social,Business
+C00857,2025-07-18,North West,Organic Search,Standard
+C00858,2024-06-05,North West,Direct,Premium
+C00859,2025-02-23,London,Email,Standard
+C00860,2025-09-20,North West,Paid Social,Standard
+C00861,2024-04-10,U.K.,Paid Search,Standard
+C00862,2024-02-08,Wales,Email,Standard
+C00863,2024-12-06,South East,Email,Standard
+C00864,2024-08-28,Wales,Direct,Standard
+C00865,2024-03-16,South East,Paid Search,Premium
+C00866,2025-07-11,South West,Organic Search,Business
+C00867,2024-05-31,London,Paid Social,Standard
+C00868,2024-06-19,North East,Direct,Standard
+C00869,2025-09-19,Midlands,Paid Search,Standard
+C00870,2024-10-10,South East,Affiliate,Standard
+C00871,2024-06-13,South East,Affiliate,Standard
+C00872,2024-10-01,Scotland,Paid Social,Standard
+C00873,2024-12-19,London,Affiliate,Premium
+C00874,2025-06-24,South West,Paid Search,Standard
+C00875,2024-01-02,Wales,Paid Search,Standard
+C00876,2025-11-16,Scotland,Email,Standard
+C00877,2024-07-09,London,Direct,Standard
+C00878,2024-03-04,London,Organic Search,Standard
+C00879,2024-03-28,London,Paid Social,Premium
+C00880,2024-04-12,Midlands,Email,Standard
+C00881,2025-08-20,South West,Paid Search,Premium
+C00882,2025-07-09,South East,Paid Search,Standard
+C00883,2025-02-25,South East,Direct,Standard
+C00884,2024-08-22,Midlands,Organic Search,Standard
+C00885,2024-06-20,South East,Paid Search,Business
+C00886,2025-06-04,North East,Organic Search,Standard
+C00887,2025-06-25,North West,Paid Social,Business
+C00888,2024-01-19,North East,Email,Standard
+C00889,2025-04-12,North West,Paid Social,Business
+C00890,2025-03-19,London,Email,Standard
+C00891,2025-01-28,South East,Email,Standard
+C00892,2024-03-19,North West,Affiliate,Standard
+C00893,2024-09-24,North West,Email,Standard
+C00894,2024-09-14,North West,Paid Search,Premium
+C00895,2025-02-23,South West,Paid Search,Premium
+C00896,2025-03-05,Midlands,Paid Social,Standard
+C00897,2024-06-22,North West,Paid Search,Standard
+C00898,2025-07-17,South East,Organic Search,Premium
+C00899,2025-01-25,North West,Paid Search,Standard
+C00900,2024-02-03,Midlands,Email,Standard
+C00901,2024-10-22,Scotland,Paid Search,Standard
+C00902,2025-02-10,North West,Direct,Premium
+C00903,2024-02-29,London,Direct,Standard
+C00904,2025-04-08,South West,Paid Search,Standard
+C00905,2024-10-31,Scotland,Organic Search,Standard
+C00906,2024-09-01,North West,Paid Search,Standard
+C00907,2024-06-17,South West,Affiliate,Premium
+C00908,2024-03-20,South East,Email,Standard
+C00909,2024-06-22,South West,Organic Search,Premium
+C00910,2024-11-05,Scotland,Email,Standard
+C00911,2024-06-10,Scotland,Paid Search,Premium
+C00912,2024-08-27,Scotland,Paid Search,Standard
+C00913,2024-07-18,London,Paid Search,Standard
+C00914,2025-04-26,London,Email,Premium
+C00915,2024-06-23,South East,Direct,Premium
+C00916,2025-08-08,North West,Affiliate,Standard
+C00917,2025-06-24,London,Paid Search,Standard
+C00918,2025-04-05,Scotland,Organic Search,Premium
+C00919,2025-05-04,South East,Affiliate,Premium
+C00920,2025-08-03,North East,Paid Search,Standard
+C00921,2025-02-17,North East,Paid Social,Standard
+C00922,2024-11-19,South East,Affiliate,Standard
+C00923,2024-09-22,Wales,Paid Social,Standard
+C00924,2025-04-28,Midlands,Paid Search,Standard
+C00925,2024-01-15,Scotland,Paid Search,Standard
+C00926,2024-07-12,Scotland,Affiliate,Standard
+C00927,2024-10-25,Midlands,Email,Standard
+C00928,2024-12-31,South West,Affiliate,Premium
+C00929,2025-02-24,Scotland,Paid Social,Premium
+C00930,2024-02-11,Midlands,Email,Standard
+C00931,2024-05-15,Midlands,Email,Premium
+C00932,2024-06-06,South West,Paid Social,Premium
+C00933,2024-11-22,North West,Paid Search,Premium
+C00934,2025-03-22,London,Paid Search,Standard
+C00935,2025-06-12,London,Organic Search,Premium
+C00936,2025-07-07,Midlands,Paid Search,Premium
+C00937,2025-04-30,London,Paid Search,Standard
+C00938,2025-04-02,London,Email,Standard
+C00939,2024-12-18,North West,Direct,Standard
+C00940,2025-09-04,North West,Paid Social,Standard
+C00941,2025-07-14,Midlands,Email,Standard
+C00942,2025-09-04,North East,Affiliate,Standard
+C00943,2025-09-24,London,Paid Search,Standard
+C00944,2024-11-07,South East,Affiliate,Standard
+C00945,2025-03-19,North West,Organic Search,Standard
+C00946,2024-11-15,South West,Paid Search,Standard
+C00947,2025-09-22,London,Affiliate,Premium
+C00948,2024-11-11,Midlands,Direct,Standard
+C00949,2024-11-14,London,Paid Search,Business
+C00950,2025-07-09,London,Affiliate,Standard
+C00951,2024-08-25,Midlands,Paid Search,Premium
+C00952,2025-04-21,North East,Affiliate,Standard
+C00953,2025-10-25,South West,Paid Social,Standard
+C00954,2025-04-24,South East,Affiliate,Standard
+C00955,2025-08-01,Scotland,Affiliate,Standard
+C00956,2024-09-15,Scotland,Direct,Standard
+C00957,2024-06-10,Midlands,Organic Search,Standard
+C00958,2024-05-21,Scotland,Organic Search,Standard
+C00959,2024-05-11,South West,Paid Search,Premium
+C00960,2025-06-03,Scotland,Paid Search,Standard
+C00961,2025-08-24,Wales,Paid Social,Premium
+C00962,2024-11-11,London,Organic Search,Standard
+C00963,2024-07-06,South West,Email,Standard
+C00964,2025-10-27,South East,Email,Premium
+C00965,2025-05-11,London,Direct,Standard
+C00966,2025-02-22,London,Organic Search,Standard
+C00967,2024-07-22,South East,Organic Search,Standard
+C00968,2024-09-15,London,Paid Social,Premium
+C00969,2025-05-27,Scotland,Paid Social,Standard
+C00970,2025-01-23,Wales,Direct,Standard
+C00971,2025-04-04,London,Paid Search,Premium
+C00972,2025-02-15,Scotland,Organic Search,Premium
+C00973,2024-06-28,South East,Organic Search,Business
+C00974,2024-03-17,North West,Paid Social,Standard
+C00975,2025-01-07,Wales,Affiliate,Standard
+C00976,2024-12-25,Scotland,Email,Standard
+C00977,2025-06-07,London,Paid Search,Standard
+C00978,2025-08-19,South East,Email,Standard
+C00979,2025-05-21,South East,Paid Social,Business
+C00980,2025-04-18,North East,Paid Social,Standard
+C00981,2024-01-30,London,Email,Standard
+C00982,2024-09-20,North East,Paid Search,Standard
+C00983,2025-05-19,South East,Organic Search,Standard
+C00984,2024-02-11,London,Paid Search,Standard
+C00985,2024-11-08,South West,Email,Standard
+C00986,2024-09-25,London,Affiliate,Standard
+C00987,2025-06-22,London,Organic Search,Standard
+C00988,2024-07-29,South West,Paid Social,Premium
+C00989,2024-06-02,North West,Affiliate,Premium
+C00990,2025-08-09,London,Paid Social,Premium
+C00991,2025-01-25,South East,Organic Search,Standard
+C00992,2024-08-03,South West,Affiliate,Standard
+C00993,2025-02-21,South East,Email,Standard
+C00994,2024-09-21,North East,Paid Social,Premium
+C00995,2025-05-09,South West,Affiliate,Business
+C00996,2024-09-24,North West,Affiliate,Standard
+C00997,2024-11-12,Wales,Organic Search,Standard
+C00998,2024-01-01,London,Organic Search,Standard
+C00999,2024-09-06,London,Email,Standard
+C01000,2024-03-07,Midlands,Paid Social,Standard
+C01001,2025-03-14,Midlands,Paid Search,Standard
+C01002,2024-09-11,Midlands,Email,Standard
+C01003,2024-09-12,London,Direct,Standard
+C01004,2025-02-01,Wales,Paid Social,Standard
+C01005,2025-01-08,Scotland,Organic Search,Standard
+C01006,2024-09-06,South East,Email,Standard
+C01007,2024-10-30,London,Organic Search,Standard
+C01008,2024-01-11,Scotland,Affiliate,Premium
+C01009,2024-09-08,Midlands,Paid Search,Standard
+C01010,2024-06-12,London,Organic Search,Standard
+C01011,2024-11-13,Scotland,Paid Search,Premium
+C01012,2024-07-09,Midlands,Paid Search,Standard
+C01013,2024-04-21,North East,Paid Social,Standard
+C01014,2024-08-21,North East,Affiliate,Standard
+C01015,2024-02-23,South West,Organic Search,Standard
+C01016,2025-08-05,South East,Paid Social,Standard
+C01017,2024-09-01,South East,Paid Search,Premium
+C01018,2024-05-06,London,Paid Social,Standard
+C01019,2025-02-23,South East,Email,Standard
+C01020,2025-09-23,Midlands,Paid Social,Standard
+C01021,2024-07-25,London,Paid Search,Standard
+C01022,2024-12-05,London,Paid Social,Standard
+C01023,2025-04-29,London,Email,Standard
+C01024,2024-05-14,Scotland,Paid Social,Standard
+C01025,2024-07-06,South East,Organic Search,Standard
+C01026,2025-01-07,London,Paid Search,Premium
+C01027,2025-10-28,Midlands,Organic Search,Standard
+C01028,2025-01-25,South East,Direct,Standard
+C01029,2024-04-29,North West,Direct,Business
+C01030,2025-01-20,Scotland,Paid Search,Standard
+C01031,2024-05-18,Scotland,Paid Search,Standard
+C01032,2024-01-11,Wales,Organic Search,Standard
+C01033,2025-04-11,North West,Direct,Standard
+C01034,2025-06-15,London,Paid Social,Standard
+C01035,2024-11-11,London,Paid Search,Premium
+C01036,2024-05-31,London,Paid Search,Standard
+C01037,2025-01-27,Midlands,Email,Standard
+C01038,2024-03-10,London,Organic Search,Standard
+C01039,2024-01-03,South West,Paid Search,Premium
+C01040,2025-01-19,Midlands,Paid Social,Premium
+C01041,2025-05-07,Scotland,Affiliate,Standard
+C01042,2025-08-07,London,Paid Social,Premium
+C01043,2024-10-14,Midlands,Paid Social,Standard
+C01044,2024-05-13,Midlands,Email,Standard
+C01045,2024-06-26,London,Affiliate,Standard
+C01046,2024-02-15,South East,Paid Search,Premium
+C01047,2025-04-08,London,Paid Social,Standard
+C01048,2024-01-24,South East,Paid Search,Standard
+C01049,2024-05-15,North West,Organic Search,Standard
+C01050,2024-11-29,Midlands,Direct,Business
+C01051,2024-03-05,London,Direct,Business
+C01052,2024-08-28,North West,Organic Search,Premium
+C01053,2024-08-31,North West,Direct,Standard
+C01054,2024-05-16,North West,Organic Search,Standard
+C01055,2024-10-31,South West,Organic Search,Standard
+C01056,2025-09-25,South East,Paid Social,Standard
+C01057,2025-07-24,South West,Paid Search,Standard
+C01058,2025-07-21,South East,Paid Social,Standard
+C01059,2024-02-04,North West,Email,Standard
+C01060,2024-03-14,Scotland,Affiliate,Standard
+C01061,2024-01-25,North West,Paid Search,Standard
+C01062,2024-08-01,South East,Paid Social,Standard
+C01063,2024-10-24,London,Paid Social,Standard
+C01064,2024-10-27,London,Organic Search,Premium
+C01065,2025-05-12,London,Paid Search,Premium
+C01066,2025-03-08,North West,Paid Search,Standard
+C01067,2025-08-23,South East,Paid Social,Standard
+C01068,2025-01-14,Scotland,Organic Search,Standard
+C01069,2025-02-15,North West,Paid Search,Standard
+C01070,2024-01-19,North East,Paid Social,Standard
+C01071,2025-07-11,London,Paid Search,Standard
+C01072,2024-11-18,London,Organic Search,Standard
+C01073,2025-08-19,South East,Direct,Premium
+C01074,2025-08-29,London,Organic Search,Standard
+C01075,2024-11-12,London,Affiliate,Business
+C01076,2025-05-05,South East,Paid Search,Standard
+C01077,2025-05-05,South East,Paid Search,Premium
+C01078,2025-09-05,South East,Paid Search,Standard
+C01079,2025-04-25,South East,Paid Search,Standard
+C01080,2024-01-10,North West,Organic Search,Premium
+C01081,2024-11-02,London,Organic Search,Standard
+C01082,2024-08-29,South East,Paid Social,Premium
+C01083,2025-04-22,North West,Email,Standard
+C01084,2025-10-07,London,Organic Search,Standard
+C01085,2025-06-23,Midlands,Paid Search,Standard
+C01086,2025-11-05,Midlands,Organic Search,Standard
+C01087,2024-01-02,South East,Paid Social,Standard
+C01088,2025-04-01,Scotland,Paid Social,Standard
+C01089,2025-08-21,South East,Organic Search,Standard
+C01090,2025-07-13,South East,Paid Search,Standard
+C01091,2024-11-07,London,Direct,Standard
+C01092,2024-07-10,London,Affiliate,Standard
+C01093,2025-02-21,London,Email,Premium
+C01094,2024-11-18,Wales,Direct,Standard
+C01095,2024-05-29,South West,Paid Search,Standard
+C01096,2025-02-14,South East,Direct,Standard
+C01097,2024-07-26,South East,Direct,Standard
+C01098,2024-11-09,North East,Paid Search,Premium
+C01099,2024-04-01,London,Paid Search,Standard
+C01100,2024-03-02,London,Organic Search,Standard
+C01101,2024-01-06,South East,Email,Premium
+C01102,2025-09-23,London,Paid Search,Standard
+C01103,2025-10-25,South East,Paid Search,Premium
+C01104,2024-06-09,London,Paid Search,Standard
+C01105,2024-06-28,Midlands,Direct,Standard
+C01106,2025-06-12,Midlands,Email,Standard
+C01107,2024-02-23,London,Email,Business
+C01108,2025-01-01,London,Paid Search,Business
+C01109,2024-01-19,Midlands,Paid Search,Premium
+C01110,2024-12-24,North West,Affiliate,Standard
+C01111,2025-06-15,Midlands,Organic Search,Standard
+C01112,2024-01-20,London,Paid Social,Standard
+C01113,2025-11-02,South East,Affiliate,Standard
+C01114,2024-03-28,Midlands,Affiliate,Standard
+C01115,2024-07-02,North West,Organic Search,Standard
+C01116,2025-02-16,Wales,Paid Social,Standard
+C01117,2024-02-15,London,Organic Search,Standard
+C01118,2025-07-26,South West,Affiliate,Premium
+C01119,2025-04-05,North East,Paid Search,Standard
+C01120,2024-03-25,Scotland,Paid Social,Standard
+C01121,2025-01-05,Scotland,Organic Search,Standard
+C01122,2024-12-08,South East,Organic Search,Standard
+C01123,2025-06-02,London,Paid Social,Premium
+C01124,2025-04-11,South East,Paid Search,Standard
+C01125,2025-09-02,South East,Direct,Standard
+C01126,2024-04-26,South East,Paid Search,Standard
+C01127,2025-08-13,Wales,Organic Search,Standard
+C01128,2025-02-24,North East,Affiliate,Standard
+C01129,2025-11-01,Midlands,Email,Standard
+C01130,2025-03-02,Midlands,Organic Search,Premium
+C01131,2025-02-19,London,Paid Social,Standard
+C01132,2024-01-01,Scotland,Paid Search,Business
+C01133,2025-09-06,Scotland,Email,Standard
+C01134,2024-01-12,South West,Direct,Standard
+C01135,2025-10-26,London,Organic Search,Standard
+C01136,2025-04-27,London,Paid Search,Standard
+C01137,2024-06-18,London,Organic Search,Standard
+C01138,2024-05-06,Midlands,Paid Search,Standard
+C01139,2024-03-20,South West,Direct,Standard
+C01140,2025-08-22,North East,Affiliate,Premium
+C01141,2025-06-12,South West,Email,Standard
+C01142,2025-07-28,London,Paid Search,Standard
+C01143,2025-07-11,South East,Email,Standard
+C01144,2025-08-21,North West,Paid Social,Standard
+C01145,2025-07-01,Midlands,Email,Standard
+C01146,2025-04-09,London,Paid Social,Standard
+C01147,2024-02-02,North West,Organic Search,Premium
+C01148,2025-05-27,London,Paid Search,Premium
+C01149,2025-05-31,North East,Paid Social,Standard
+C01150,2024-03-07,North East,Affiliate,Premium
+C01151,2025-02-24,Midlands,Affiliate,Standard
+C01152,2025-03-23,South East,Affiliate,Standard
+C01153,2024-12-10,South East,Organic Search,Standard
+C01154,2025-05-21,Scotland,Affiliate,Standard
+C01155,2024-09-15,Wales,Paid Social,Standard
+C01156,2024-07-01,Wales,Affiliate,Premium
+C01157,2024-05-20,South West,Paid Social,Standard
+C01158,2024-06-23,Midlands,Direct,Standard
+C01159,2025-05-03,North West,Affiliate,Standard
+C01160,2024-03-01,South East,Affiliate,Standard
+C01161,2024-12-05,North West,Paid Social,Standard
+C01162,2024-04-30,London,Paid Search,Premium
+C01163,2024-03-28,North East,Paid Social,Standard
+C01164,2024-03-03,London,Paid Social,Standard
+C01165,2024-01-18,North West,Affiliate,Standard
+C01166,2024-12-11,North West,Direct,Premium
+C01167,2024-05-17,North East,Paid Social,Standard
+C01168,2024-10-04,North West,Paid Search,Standard
+C01169,2025-09-07,London,Affiliate,Premium
+C01170,2024-10-01,London,Paid Search,Premium
+C01171,2024-03-20,London,Direct,Premium
+C01172,2024-12-17,London,Paid Search,Standard
+C01173,2025-04-06,Midlands,Paid Social,Standard
+C01174,2024-03-12,North East,Affiliate,Standard
+C01175,2025-02-18,North West,Organic Search,Standard
+C01176,2024-07-27,London,Paid Search,Premium
+C01177,2024-12-22,Scotland,Organic Search,Business
+C01178,2024-10-20,London,Organic Search,Standard
+C01179,2025-04-08,Midlands,Affiliate,Standard
+C01180,2025-08-31,Scotland,Paid Social,Premium
+C01181,2024-05-30,South East,Organic Search,Standard
+C01182,2025-05-03,London,Organic Search,Premium
+C01183,2025-07-21,North West,Email,Standard
+C01184,2025-06-28,Scotland,Affiliate,Standard
+C01185,2024-11-24,London,Email,Standard
+C01186,2024-11-05,North West,Email,Standard
+C01187,2024-04-22,Midlands,Organic Search,Premium
+C01188,2025-03-29,London,Organic Search,Standard
+C01189,2024-08-08,London,Organic Search,Standard
+C01190,2024-02-09,Wales,Organic Search,Standard
+C01191,2025-07-19,North West,Paid Social,Standard
+C01192,2025-11-02,London,Organic Search,Standard
+C01193,2025-11-09,Wales,Paid Search,Standard
+C01194,2024-11-26,Midlands,Email,Standard
+C01195,2025-04-19,North West,Direct,Business
+C01196,2025-03-16,South East,Email,Premium
+C01197,2025-04-28,London,Paid Social,Standard
+C01198,2025-05-13,South East,Organic Search,Standard
+C01199,2025-04-09,North East,Organic Search,Standard
+C01200,2024-04-19,North West,Affiliate,Standard
+C01201,2025-08-04,Wales,Email,Premium
+C01202,2025-02-12,London,Paid Search,Premium
+C01203,2025-03-28,Scotland,Paid Search,Standard
+C01204,2025-06-10,South East,Email,Standard
+C01205,2024-08-31,North West,Paid Social,Standard
+C01206,2025-08-04,London,Organic Search,Premium
+C01207,2025-11-15,London,Affiliate,Standard
+C01208,2024-08-18,London,Paid Social,Business
+C01209,2024-01-18,Scotland,Paid Social,Standard
+C01210,2024-11-28,South West,Paid Search,Standard
+C01211,2024-03-27,North East,Paid Social,Standard
+C01212,2024-02-07,North West,Affiliate,Standard
+C01213,2024-03-08,South East,Paid Search,Standard
+C01214,2025-04-10,North East,Paid Search,Standard
+C01215,2025-02-06,Midlands,Organic Search,Premium
+C01216,2024-06-04,Scotland,Paid Search,Standard
+C01217,2025-10-06,North East,Email,Standard
+C01218,2024-01-17,Midlands,Paid Search,Standard
+C01219,2025-06-07,London,Affiliate,Standard
+C01220,2024-09-21,North East,Paid Search,Standard
+C01221,2024-08-27,London,Paid Social,Standard
+C01222,2024-02-26,South West,Paid Social,Standard
+C01223,2024-09-17,Midlands,Email,Standard
+C01224,2024-02-16,Scotland,Paid Social,Standard
+C01225,2025-05-20,South East,Paid Search,Premium
+C01226,2025-02-06,North West,Direct,Standard
+C01227,2025-07-30,Midlands,Paid Search,Premium
+C01228,2025-06-11,North East,Organic Search,Standard
+C01229,2024-12-04,Scotland,Paid Social,Premium
+C01230,2024-08-03,Wales,Paid Social,Standard
+C01231,2025-07-26,Midlands,Affiliate,Premium
+C01232,2024-08-31,South East,Paid Search,Premium
+C01233,2025-06-07,South East,Affiliate,Standard
+C01234,2024-07-04,Wales,Paid Search,Standard
+C01235,2025-05-22,London,Affiliate,Standard
+C01236,2024-12-08,South East,Paid Search,Standard
+C01237,2025-09-06,South East,Email,Standard
+C01238,2024-05-03,London,Email,Standard
+C01239,2024-06-16,North West,Paid Search,Standard
+C01240,2025-02-25,South West,Organic Search,Standard
+C01241,2025-10-24,London,Paid Search,Standard
+C01242,2024-01-24,London,Email,Standard
+C01243,2025-10-01,London,Paid Search,Premium
+C01244,2025-10-08,Midlands,Paid Search,Standard
+C01245,2025-01-27,London,Affiliate,Standard
+C01246,2024-06-08,South West,Paid Search,Standard
+C01247,2024-07-04,South West,Paid Social,Business
+C01248,2025-03-15,South West,Paid Search,Standard
+C01249,2025-01-02,London,Direct,Standard
+C01250,2024-09-13,London,Affiliate,Premium
+C01251,2024-11-09,London,Paid Search,Standard
+C01252,2024-07-20,North West,Paid Search,Standard
+C01253,2024-12-31,London,Paid Social,Standard
+C01254,2025-03-17,Midlands,Paid Search,Standard
+C01255,2024-10-23,South East,Direct,Standard
+C01256,2024-06-10,North East,Paid Social,Premium
+C01257,2025-03-28,Midlands,Organic Search,Premium
+C01258,2024-03-27,London,Paid Social,Standard
+C01259,2024-07-24,North East,Organic Search,Standard
+C01260,2024-01-05,North West,Paid Social,Standard
+C01261,2025-10-03,Scotland,Direct,Premium
+C01262,2025-07-06,London,Direct,Premium
+C01263,2024-05-05,North West,Paid Search,Standard
+C01264,2024-05-21,South East,Paid Social,Standard
+C01265,2025-01-03,South East,Paid Search,Standard
+C01266,2024-06-26,London,Organic Search,Standard
+C01267,2025-09-03,South East,Affiliate,Standard
+C01268,2024-10-28,Midlands,Affiliate,Premium
+C01269,2025-05-11,London,Organic Search,Standard
+C01270,2025-01-15,North East,Email,Premium
+C01271,2025-06-18,Midlands,Email,Standard
+C01272,2025-01-31,London,Paid Search,Standard
+C01273,2024-08-12,London,Affiliate,Standard
+C01274,2025-04-24,Wales,Paid Search,Standard
+C01275,2024-09-05,Wales,Affiliate,Standard
+C01276,2024-09-29,Midlands,Email,Standard
+C01277,2025-03-07,London,Paid Social,Standard
+C01278,2025-06-14,North West,Affiliate,Standard
+C01279,2025-10-02,North East,Organic Search,Standard
+C01280,2024-08-06,North West,Direct,Standard
+C01281,2025-08-22,Midlands,Affiliate,Business
+C01282,2024-04-02,Wales,Email,Standard
+C01283,2025-04-04,North East,Direct,Standard
+C01284,2025-07-09,South East,Paid Search,Premium
+C01285,2025-06-13,Scotland,Paid Social,Standard
+C01286,2025-06-05,North East,Paid Search,Standard
+C01287,2024-07-23,London,Affiliate,Standard
+C01288,2025-11-09,North West,Paid Social,Standard
+C01289,2024-08-30,London,Email,Standard
+C01290,2024-09-11,London,Email,Standard
+C01291,2025-08-30,Wales,Direct,Standard
+C01292,2024-01-05,Midlands,Paid Social,Standard
+C01293,2024-10-28,London,Email,Standard
+C01294,2024-06-17,Wales,Email,Standard
+C01295,2024-02-06,London,Affiliate,Premium
+C01296,2025-08-11,South West,Paid Social,Standard
+C01297,2024-02-01,North East,Paid Search,Standard
+C01298,2025-08-29,South West,Paid Social,Standard
+C01299,2025-05-19,London,Affiliate,Standard
+C01300,2024-06-18,South East,Affiliate,Standard
+C01301,2025-03-03,Midlands,Paid Social,Standard
+C01302,2025-08-04,South East,Direct,Premium
+C01303,2024-10-20,Midlands,Paid Search,Standard
+C01304,2025-10-16,Midlands,Paid Social,Standard
+C01305,2024-06-24,Scotland,Paid Social,Premium
+C01306,2024-09-11,South East,Paid Search,Standard
+C01307,2025-01-10,London,Organic Search,Standard
+C01308,2024-06-28,North West,Organic Search,Premium
+C01309,2024-12-31,Midlands,Direct,Standard
+C01310,2024-07-22,Scotland,Paid Search,Standard
+C01311,2025-11-18,Scotland,Organic Search,Standard
+C01312,2025-03-19,South East,Paid Search,Standard
+C01313,2025-11-07,North West,Affiliate,Standard
+C01314,2025-05-04,South East,Organic Search,Standard
+C01315,2024-02-16,North West,Affiliate,Standard
+C01316,2025-11-03,South West,Organic Search,Standard
+C01317,2025-09-16,Midlands,Affiliate,Standard
+C01318,2024-01-02,Midlands,Direct,Standard
+C01319,2025-09-08,South East,Email,Standard
+C01320,2025-07-09,Midlands,Email,Standard
+C01321,2025-03-27,South West,Organic Search,Premium
+C01322,2025-09-03,London,Email,Standard
+C01323,2025-11-14,Scotland,Paid Social,Standard
+C01324,2025-10-27,Scotland,Organic Search,Standard
+C01325,2024-10-02,South West,Paid Social,Premium
+C01326,2025-11-08,North West,Paid Social,Standard
+C01327,2025-07-21,Wales,Organic Search,Standard
+C01328,2025-11-07,South West,Email,Business
+C01329,2025-04-16,South East,Direct,Standard
+C01330,2024-04-18,South West,Direct,Premium
+C01331,2025-09-08,North West,Email,Standard
+C01332,2024-07-20,London,Email,Business
+C01333,2024-05-24,South East,Paid Social,Business
+C01334,2025-09-25,South East,Email,Standard
+C01335,2025-03-10,South East,Paid Search,Standard
+C01336,2024-08-13,North West,Paid Search,Standard
+C01337,2024-04-10,London,Organic Search,Standard
+C01338,2024-03-30,South West,Paid Search,Standard
+C01339,2024-06-04,North West,Paid Search,Standard
+C01340,2024-08-27,Midlands,Paid Search,Standard
+C01341,2024-10-23,Scotland,Paid Search,Standard
+C01342,2025-07-08,London,Organic Search,Standard
+C01343,2024-03-19,North West,Organic Search,Standard
+C01344,2024-07-07,London,Affiliate,Standard
+C01345,2025-06-29,Wales,Paid Social,Standard
+C01346,2025-08-23,Midlands,Paid Search,Standard
+C01347,2024-07-12,London,Paid Search,Business
+C01348,2025-08-03,London,Affiliate,Standard
+C01349,2025-06-13,North West,Organic Search,Standard
+C01350,2024-06-23,Wales,Organic Search,Premium
+C01351,2024-06-12,Midlands,Organic Search,Standard
+C01352,2024-09-02,South East,Organic Search,Premium
+C01353,2024-01-23,North West,Paid Social,Standard
+C01354,2025-10-19,Midlands,Paid Search,Standard
+C01355,2024-08-15,Scotland,Direct,Standard
+C01356,2025-11-02,North West,Paid Search,Standard
+C01357,2024-10-17,South West,Direct,Standard
+C01358,2025-05-12,London,Email,Standard
+C01359,2025-05-13,Midlands,Organic Search,Standard
+C01360,2025-07-22,London,Paid Search,Standard
+C01361,2025-09-30,South West,Email,Standard
+C01362,2024-02-05,South East,Paid Social,Standard
+C01363,2024-02-15,London,Paid Search,Premium
+C01364,2024-03-16,North West,Direct,Standard
+C01365,2025-06-05,London,Direct,Standard
+C01366,2025-11-12,South East,Paid Search,Standard
+C01367,2025-01-18,Scotland,Affiliate,Standard
+C01368,2025-01-14,South East,Email,Standard
+C01369,2024-05-03,North East,Paid Search,Standard
+C01370,2025-05-02,Scotland,Organic Search,Standard
+C01371,2025-04-12,North East,Affiliate,Premium
+C01372,2025-09-20,Scotland,Paid Social,Premium
+C01373,2024-06-21,London,Direct,Standard
+C01374,2025-06-08,United Kingdom,Direct,Standard
+C01375,2025-07-31,London,Paid Social,Standard
+C01376,2025-10-08,Midlands,Paid Search,Standard
+C01377,2025-05-04,Midlands,Organic Search,Standard
+C01378,2025-03-06,North East,Paid Search,Standard
+C01379,2025-04-16,North West,Direct,Premium
+C01380,2024-12-13,London,Affiliate,Standard
+C01381,2025-08-29,North West,Organic Search,Standard
+C01382,2025-10-26,South East,Direct,Standard
+C01383,2025-07-18,North West,Direct,Standard
+C01384,2025-11-10,North East,Affiliate,Standard
+C01385,2025-10-19,London,Paid Search,Standard
+C01386,2025-10-18,London,Direct,Standard
+C01387,2025-10-18,North East,Organic Search,Standard
+C01388,2024-06-02,South West,Email,Standard
+C01389,2025-03-14,South East,Direct,Standard
+C01390,2024-08-11,London,Organic Search,Standard
+C01391,2025-03-10,Wales,Organic Search,Standard
+C01392,2025-09-05,South East,Organic Search,Standard
+C01393,2025-08-09,North West,Organic Search,Standard
+C01394,2025-09-27,London,Organic Search,Standard
+C01395,2024-10-29,South West,Paid Search,Standard
+C01396,2025-08-06,South East,Paid Search,Standard
+C01397,2024-05-29,London,Paid Social,Standard
+C01398,2025-10-11,South West,Paid Social,Standard
+C01399,2025-08-19,Midlands,Email,Business
+C01400,2024-10-06,Wales,Paid Social,Business
+C01401,2024-01-31,South West,Email,Standard
+C01402,2025-05-12,North West,Email,Premium
+C01403,2024-04-28,South East,Direct,Standard
+C01404,2024-11-17,North East,Organic Search,Standard
+C01405,2024-08-16,South East,Organic Search,Standard
+C01406,2024-09-20,North West,Direct,Standard
+C01407,2024-02-17,London,Organic Search,Business
+C01408,2024-08-06,Wales,Email,Standard
+C01409,2024-07-07,London,Paid Social,Standard
+C01410,2024-06-01,Wales,Paid Search,Standard
+C01411,2025-04-19,North West,Paid Social,Standard
+C01412,2025-04-03,Wales,Organic Search,Standard
+C01413,2024-03-02,South East,Email,Premium
+C01414,2025-07-30,North East,Affiliate,Premium
+C01415,2024-11-21,South East,Email,Standard
+C01416,2024-02-29,Midlands,Paid Social,Standard
+C01417,2024-03-24,North West,Organic Search,Standard
+C01418,2024-07-13,London,Paid Search,Standard
+C01419,2025-08-20,South East,Organic Search,Standard
+C01420,2024-02-25,Wales,Direct,Premium
+C01421,2024-07-12,North West,Organic Search,Premium
+C01422,2024-11-02,North East,Email,Standard
+C01423,2025-07-19,London,Email,Standard
+C01424,2024-11-08,Scotland,Organic Search,Standard
+C01425,2024-06-18,Midlands,Organic Search,Standard
+C01426,2024-12-11,Midlands,Affiliate,Business
+C01427,2025-09-29,Scotland,Organic Search,Standard
+C01428,2024-02-25,South West,Direct,Standard
+C01429,2024-01-26,Wales,Direct,Premium
+C01430,2024-04-13,South West,Paid Social,Standard
+C01431,2024-01-20,South East,Email,Premium
+C01432,2025-09-08,London,Direct,Standard
+C01433,2025-10-12,Midlands,Paid Search,Standard
+C01434,2024-07-23,Midlands,Affiliate,Premium
+C01435,2025-10-26,South East,Paid Search,Premium
+C01436,2025-02-08,Midlands,Paid Social,Premium
+C01437,2025-09-07,Midlands,Paid Search,Standard
+C01438,2025-10-06,North West,Paid Social,Business
+C01439,2024-08-06,Midlands,Organic Search,Standard
+C01440,2024-06-11,London,Organic Search,Premium
+C01441,2025-01-27,Wales,Paid Search,Standard
+C01442,2025-11-07,North West,Organic Search,Standard
+C01443,2025-05-22,Midlands,Organic Search,Standard
+C01444,2024-10-10,South East,Affiliate,Standard
+C01445,2025-06-20,Scotland,Email,Standard
+C01446,2024-05-20,London,Direct,Premium
+C01447,2025-01-08,South East,Paid Social,Business
+C01448,2025-03-09,South East,Affiliate,Standard
+C01449,2024-05-08,North West,Affiliate,Premium
+C01450,2025-05-27,North East,Organic Search,Standard
+C01451,2024-01-24,North West,Email,Standard
+C01452,2024-12-20,North West,Direct,Standard
+C01453,2024-09-07,Scotland,Organic Search,Standard
+C01454,2025-08-06,North West,Affiliate,Standard
+C01455,2024-09-25,Midlands,Email,Standard
+C01456,2025-06-22,London,Direct,Standard
+C01457,2025-10-16,Scotland,Organic Search,Premium
+C01458,2024-11-15,South West,Direct,Business
+C01459,2025-10-18,South West,Organic Search,Business
+C01460,2025-10-04,Midlands,Direct,Premium
+C01461,2025-10-03,South East,Direct,Standard
+C01462,2025-01-10,Midlands,Affiliate,Standard
+C01463,2024-03-16,Scotland,Organic Search,Standard
+C01464,2024-06-26,London,Affiliate,Standard
+C01465,2025-04-28,London,Paid Search,Standard
+C01466,2024-03-13,Midlands,Paid Search,Standard
+C01467,2024-04-17,South East,Email,Standard
+C01468,2025-08-27,South West,Paid Social,Standard
+C01469,2024-08-29,Wales,Affiliate,Standard
+C01470,2024-07-26,South East,Organic Search,Standard
+C01471,2024-11-26,South West,Affiliate,Standard
+C01472,2025-03-09,North West,Email,Standard
+C01473,2024-08-20,London,Paid Search,Standard
+C01474,2025-01-30,London,Affiliate,Standard
+C01475,2025-04-02,Scotland,Organic Search,Standard
+C01476,2025-08-13,London,Organic Search,Standard
+C01477,2025-09-27,London,Paid Search,Standard
+C01478,2024-03-17,Scotland,Direct,Standard
+C01479,2024-04-26,North West,Email,Standard
+C01480,2024-09-09,Wales,Paid Search,Standard
+C01481,2025-08-07,South East,Paid Search,Business
+C01482,2025-08-30,Midlands,Paid Social,Standard
+C01483,2025-08-14,London,Paid Search,Standard
+C01484,2024-04-09,South West,Paid Search,Standard
+C01485,2025-09-03,South West,Organic Search,Premium
+C01486,2025-02-04,South West,Paid Social,Standard
+C01487,2025-02-10,North West,Paid Social,Standard
+C01488,2024-08-03,Scotland,Paid Social,Business
+C01489,2025-10-02,North West,Email,Standard
+C01490,2024-04-16,North East,Paid Search,Standard
+C01491,2025-01-29,Scotland,Paid Social,Standard
+C01492,2024-04-02,South East,Email,Standard
+C01493,2024-12-21,North West,Paid Search,Business
+C01494,2024-08-06,South East,Affiliate,Standard
+C01495,2025-09-23,Wales,Paid Social,Premium
+C01496,2025-06-14,London,Paid Search,Premium
+C01497,2024-01-25,North East,Paid Social,Standard
+C01498,2025-08-14,North East,Paid Search,Standard
+C01499,2025-08-11,North West,Email,Standard
+C01500,2024-12-25,Scotland,Paid Search,Standard
+C01501,2025-08-24,London,Organic Search,Standard
+C01502,2025-08-09,London,Direct,Standard
+C01503,2024-08-04,London,Paid Social,Standard
+C01504,2025-02-23,South East,Organic Search,Premium
+C01505,2024-10-25,North West,Paid Search,Premium
+C01506,2025-02-09,North West,Email,Premium
+C01507,2024-11-28,Midlands,Organic Search,Standard
+C01508,2025-05-08,Midlands,Paid Social,Premium
+C01509,2024-04-27,Wales,Organic Search,Standard
+C01510,2024-01-26,Scotland,Organic Search,Standard
+C01511,2025-10-14,South West,Paid Search,Standard
+C01512,2024-07-07,London,Organic Search,Business
+C01513,2025-01-21,North West,Direct,Premium
+C01514,2025-08-29,London,Organic Search,Standard
+C01515,2025-05-03,London,Paid Social,Premium
+C01516,2024-11-10,North East,Organic Search,Premium
+C01517,2025-05-30,South East,Paid Social,Standard
+C01518,2024-12-31,South East,Organic Search,Standard
+C01519,2025-06-03,London,Organic Search,Standard
+C01520,2024-08-20,South East,Email,Standard
+C01521,2025-01-20,North West,Direct,Standard
+C01522,2024-10-12,Midlands,Paid Social,Standard
+C01523,2024-09-01,North West,Organic Search,Premium
+C01524,2025-07-25,South West,Direct,Standard
+C01525,2024-01-12,Midlands,Organic Search,Standard
+C01526,2025-10-16,Wales,Paid Search,Premium
+C01527,2024-09-30,North West,Organic Search,Standard
+C01528,2025-06-13,London,Paid Search,Premium
+C01529,2024-07-30,Scotland,Paid Social,Premium
+C01530,2024-09-07,North West,Direct,Premium
+C01531,2025-06-16,London,Paid Search,Standard
+C01532,2025-05-19,South West,Organic Search,Standard
+C01533,2024-10-15,London,Organic Search,Business
+C01534,2024-12-31,London,Paid Social,Business
+C01535,2024-06-28,Midlands,Paid Search,Standard
+C01536,2025-01-27,London,Organic Search,Standard
+C01537,2024-08-26,Scotland,Paid Social,Standard
+C01538,2025-08-17,South East,Paid Social,Standard
+C01539,2025-02-11,South East,Organic Search,Standard
+C01540,2024-04-25,North West,Organic Search,Standard
+C01541,2025-09-09,South West,Paid Search,Premium
+C01542,2024-06-28,London,Paid Social,Standard
+C01543,2025-06-12,Scotland,Paid Social,Standard
+C01544,2025-09-05,North East,Organic Search,Standard
+C01545,2024-07-21,South East,Paid Social,Standard
+C01546,2025-04-02,Wales,Paid Search,Standard
+C01547,2024-03-13,Midlands,Paid Search,Standard
+C01548,2024-06-02,South East,Paid Search,Standard
+C01549,2024-01-15,South West,Paid Social,Standard
+C01550,2025-02-05,Wales,Paid Search,Standard
+C01551,2025-03-31,London,Paid Search,Standard
+C01552,2024-05-02,South East,Paid Search,Standard
+C01553,2024-01-18,Midlands,Paid Search,Standard
+C01554,2024-12-31,North West,Organic Search,Standard
+C01555,2024-06-25,London,Paid Search,Standard
+C01556,2025-07-25,Scotland,Organic Search,Premium
+C01557,2024-08-29,South West,Email,Premium
+C01558,2025-02-19,Midlands,Email,Standard
+C01559,2025-11-18,London,Direct,Standard
+C01560,2025-02-23,South East,Paid Search,Standard
+C01561,2025-08-29,South East,Affiliate,Standard
+C01562,2024-07-28,South West,Paid Social,Business
+C01563,2025-06-23,North West,Paid Social,Standard
+C01564,2024-09-25,Scotland,Paid Social,Standard
+C01565,2025-11-11,Midlands,Organic Search,Standard
+C01566,2025-05-02,North West,Paid Search,Premium
+C01567,2024-03-30,North East,Paid Social,Standard
+C01568,2024-08-30,South West,Organic Search,Standard
+C01569,2025-04-01,South East,Email,Standard
+C01570,2024-06-03,North West,Organic Search,Premium
+C01571,2025-04-20,Midlands,Organic Search,Standard
+C01572,2025-03-10,Midlands,Paid Social,Business
+C01573,2024-05-06,London,Affiliate,Premium
+C01574,2025-07-16,Scotland,Affiliate,Standard
+C01575,2024-10-17,South East,Organic Search,Standard
+C01576,2024-10-14,Scotland,Organic Search,Premium
+C01577,2024-08-25,South East,Organic Search,Premium
+C01578,2025-04-27,South East,Organic Search,Standard
+C01579,2025-05-11,North West,Affiliate,Standard
+C01580,2024-04-18,London,Paid Social,Standard
+C01581,2025-10-04,London,Affiliate,Premium
+C01582,2025-08-10,South West,Email,Standard
+C01583,2025-04-01,Wales,Affiliate,Standard
+C01584,2024-10-11,London,Organic Search,Standard
+C01585,2025-08-18,London,Organic Search,Standard
+C01586,2025-04-24,London,Paid Social,Standard
+C01587,2025-04-26,Wales,Organic Search,Standard
+C01588,2024-07-10,South West,Direct,Standard
+C01589,2024-08-23,Midlands,Paid Social,Premium
+C01590,2024-04-21,London,Email,Standard
+C01591,2025-02-25,North East,Paid Search,Standard
+C01592,2024-01-16,North West,Paid Search,Standard
+C01593,2025-09-25,Wales,Paid Search,Standard
+C01594,2025-08-01,North West,Email,Premium
+C01595,2024-06-30,Wales,Paid Social,Standard
+C01596,2025-03-10,Scotland,Direct,Standard
+C01597,2025-11-03,South East,Paid Search,Standard
+C01598,2025-10-15,South West,Paid Social,Standard
+C01599,2024-12-11,South East,Direct,Standard
+C01600,2024-02-29,North East,Organic Search,Premium
+C01601,2024-08-03,North West,Paid Search,Premium
+C01602,2025-11-03,Wales,Paid Search,Premium
+C01603,2025-06-10,North East,Organic Search,Premium
+C01604,2024-06-04,North East,Email,Premium
+C01605,2024-10-18,Wales,Paid Search,Standard
+C01606,2025-02-21,South East,Paid Search,Standard
+C01607,2024-02-19,North West,Direct,Standard
+C01608,2024-05-03,North West,Organic Search,Premium
+C01609,2025-06-24,Wales,Paid Search,Standard
+C01610,2024-04-16,North East,Organic Search,Standard
+C01611,2025-03-17,Wales,Paid Search,Standard
+C01612,2024-12-02,Midlands,Paid Social,Standard
+C01613,2025-09-30,South East,Affiliate,Standard
+C01614,2024-12-26,London,Organic Search,Standard
+C01615,2024-12-31,Midlands,Paid Social,Premium
+C01616,2025-04-15,North East,Paid Search,Standard
+C01617,2024-12-06,South East,Paid Search,Standard
+C01618,2025-05-09,London,Organic Search,Premium
+C01619,2025-09-12,South East,Affiliate,Standard
+C01620,2025-02-10,Wales,Paid Social,Standard
+C01621,2024-05-29,London,Paid Social,Standard
+C01622,2024-04-02,North West,Paid Search,Standard
+C01623,2024-02-23,South East,Organic Search,Standard
+C01624,2024-03-07,South East,Paid Social,Standard
+C01625,2024-04-12,Midlands,Direct,Standard
+C01626,2025-09-01,London,Email,Business
+C01627,2025-03-30,Scotland,Affiliate,Premium
+C01628,2024-01-07,South East,Affiliate,Standard
+C01629,2024-06-09,South West,Direct,Premium
+C01630,2024-11-09,London,Email,Standard
+C01631,2025-03-31,South East,Paid Search,Standard
+C01632,2024-06-29,Wales,Organic Search,Premium
+C01633,2024-12-12,Wales,Paid Social,Premium
+C01634,2025-10-11,London,Direct,Business
+C01635,2025-03-13,South West,Organic Search,Premium
+C01636,2025-04-22,North East,Organic Search,Standard
+C01637,2024-05-10,London,Affiliate,Standard
+C01638,2025-11-15,North West,Affiliate,Business
+C01639,2025-09-04,Wales,Paid Social,Standard
+C01640,2025-09-22,North West,Organic Search,Standard
+C01641,2024-12-09,North East,Organic Search,Standard
+C01642,2024-07-13,North West,Direct,Standard
+C01643,2025-05-23,South West,Email,Premium
+C01644,2025-01-17,South East,Direct,Standard
+C01645,2025-03-27,London,Paid Social,Standard
+C01646,2025-07-03,Midlands,Direct,Premium
+C01647,2025-05-07,Midlands,Paid Search,Standard
+C01648,2025-10-16,North West,Organic Search,Standard
+C01649,2025-07-18,South East,Direct,Standard
+C01650,2024-12-28,Scotland,Organic Search,Standard
+C01651,2025-02-14,Midlands,Affiliate,Standard
+C01652,2024-12-16,London,Paid Search,Standard
+C01653,2024-04-26,London,Paid Search,Standard
+C01654,2024-12-10,North West,Paid Search,Standard
+C01655,2024-06-04,Midlands,Paid Search,Standard
+C01656,2025-09-13,South West,Affiliate,Premium
+C01657,2025-05-27,South East,Paid Social,Standard
+C01658,2025-09-26,Scotland,Email,Standard
+C01659,2025-10-30,Midlands,Direct,Standard
+C01660,2024-07-07,South West,Paid Search,Standard
+C01661,2024-11-16,London,Affiliate,Standard
+C01662,2024-08-03,North West,Paid Social,Standard
+C01663,2024-02-17,London,Email,Premium
+C01664,2024-10-15,North West,Paid Search,Standard
+C01665,2024-02-25,South East,Organic Search,Standard
+C01666,2025-04-13,London,Affiliate,Standard
+C01667,2024-11-30,London,Paid Search,Premium
+C01668,2025-06-07,North West,Email,Standard
+C01669,2025-07-09,London,Paid Search,Business
+C01670,2024-09-17,South West,Organic Search,Premium
+C01671,2025-02-23,South East,Organic Search,Premium
+C01672,2024-02-03,Wales,Email,Standard
+C01673,2024-01-04,London,Organic Search,Standard
+C01674,2025-07-22,Midlands,Email,Standard
+C01675,2024-02-26,South West,Affiliate,Premium
+C01676,2024-09-16,South West,Paid Search,Premium
+C01677,2025-08-22,London,Paid Social,Standard
+C01678,2025-09-28,North West,Paid Search,Premium
+C01679,2024-02-01,North West,Paid Social,Standard
+C01680,2024-08-29,South East,Affiliate,Standard
+C01681,2025-08-17,North West,Organic Search,Standard
+C01682,2025-07-21,South West,Organic Search,Standard
+C01683,2025-01-03,North West,Email,Standard
+C01684,2025-02-05,South East,Paid Search,Premium
+C01685,2025-07-25,North East,Direct,Premium
+C01686,2025-11-04,Midlands,Paid Search,Standard
+C01687,2024-04-04,South East,Direct,Standard
+C01688,2024-08-08,London,Organic Search,Standard
+C01689,2025-07-14,London,Organic Search,Standard
+C01690,2025-10-13,North West,Affiliate,Standard
+C01691,2024-10-21,South East,Affiliate,Standard
+C01692,2024-03-09,London,Direct,Standard
+C01693,2024-04-03,London,Direct,Standard
+C01694,2025-06-26,London,Paid Search,Standard
+C01695,2025-06-19,Midlands,Paid Social,Premium
+C01696,2025-02-14,South East,Paid Social,Standard
+C01697,2024-03-13,Scotland,Organic Search,Premium
+C01698,2024-02-14,Wales,Organic Search,Premium
+C01699,2024-07-24,North East,Organic Search,Standard
+C01700,2025-05-02,London,Affiliate,Standard
+C01701,2024-10-25,Midlands,Paid Social,Standard
+C01702,2024-01-31,Scotland,Email,Standard
+C01703,2024-06-07,Midlands,Direct,Premium
+C01704,2025-08-17,London,Paid Social,Standard
+C01705,2025-03-30,South West,Organic Search,Standard
+C01706,2024-12-26,North West,Email,Standard
+C01707,2025-05-29,North West,Organic Search,Standard
+C01708,2025-07-18,South East,Direct,Standard
+C01709,2025-06-12,South East,Paid Search,Standard
+C01710,2024-03-16,North West,Direct,Standard
+C01711,2024-11-08,Midlands,Paid Search,Standard
+C01712,2024-06-21,London,Paid Search,Standard
+C01713,2024-08-01,Scotland,Email,Standard
+C01714,2025-08-06,London,Paid Social,Premium
+C01715,2025-11-19,South East,Email,Premium
+C01716,2025-01-13,South East,Direct,Premium
+C01717,2025-02-24,North West,Paid Search,Standard
+C01718,2024-09-06,North West,Paid Search,Standard
+C01719,2025-06-30,Scotland,Paid Social,Standard
+C01720,2024-01-13,Wales,Paid Search,Standard
+C01721,2024-06-09,South East,Organic Search,Business
+C01722,2024-06-23,South East,Direct,Standard
+C01723,2025-09-20,Scotland,Paid Social,Standard
+C01724,2024-10-13,London,Paid Search,Business
+C01725,2025-10-30,Wales,Organic Search,Premium
+C01726,2024-12-22,Midlands,Direct,Standard
+C01727,2025-07-18,North West,Paid Search,Standard
+C01728,2024-01-19,North West,Direct,Business
+C01729,2024-01-28,Scotland,Organic Search,Standard
+C01730,2024-11-10,Midlands,Organic Search,Standard
+C01731,2025-04-28,Midlands,Organic Search,Standard
+C01732,2024-05-23,Scotland,Organic Search,Standard
+C01733,2025-04-23,South West,Paid Social,Business
+C01734,2024-11-18,North West,Email,Standard
+C01735,2024-03-20,South West,Organic Search,Standard
+C01736,2024-05-06,North East,Organic Search,Business
+C01737,2025-06-02,Midlands,Organic Search,Standard
+C01738,2024-10-24,Scotland,Direct,Premium
+C01739,2025-02-14,London,Direct,Premium
+C01740,2024-08-16,London,Email,Standard
+C01741,2025-02-03,South West,Affiliate,Standard
+C01742,2025-02-08,London,Organic Search,Standard
+C01743,2024-03-05,South East,Organic Search,Premium
+C01744,2025-06-26,South East,Paid Search,Premium
+C01745,2025-11-06,South East,Paid Search,Business
+C01746,2024-04-26,South East,Direct,Premium
+C01747,2024-10-31,North East,Email,Standard
+C01748,2025-01-26,South East,Direct,Premium
+C01749,2024-07-28,North East,Email,Standard
+C01750,2025-02-18,Midlands,Organic Search,Standard
+C01751,2024-02-26,Midlands,Paid Search,Standard
+C01752,2025-11-08,London,Organic Search,Standard
+C01753,2024-10-21,North East,Direct,Standard
+C01754,2025-07-26,Wales,Organic Search,Standard
+C01755,2024-02-14,North West,Organic Search,Standard
+C01756,2025-10-15,London,Direct,Standard
+C01757,2024-11-24,Midlands,Organic Search,Standard
+C01758,2024-10-09,Midlands,Paid Social,Standard
+C01759,2024-10-23,North West,Paid Search,Standard
+C01760,2024-04-25,Midlands,Direct,Standard
+C01761,2024-01-16,Midlands,Paid Search,Standard
+C01762,2025-09-05,Scotland,Direct,Standard
+C01763,2024-08-16,Midlands,Paid Search,Standard
+C01764,2024-01-05,North West,Affiliate,Standard
+C01765,2024-07-22,London,Organic Search,Standard
+C01766,2024-07-28,North West,Paid Search,Premium
+C01767,2024-10-30,Midlands,Paid Social,Standard
+C01768,2025-06-21,London,Affiliate,Standard
+C01769,2025-05-30,Scotland,Organic Search,Standard
+C01770,2025-11-20,South East,Email,Premium
+C01771,2024-01-17,South East,Email,Standard
+C01772,2024-01-27,Midlands,Organic Search,Standard
+C01773,2025-03-24,Scotland,Paid Social,Standard
+C01774,2025-01-24,Midlands,Paid Social,Standard
+C01775,2024-07-14,Midlands,Email,Premium
+C01776,2024-10-03,Midlands,Direct,Standard
+C01777,2025-05-18,North West,Paid Search,Standard
+C01778,2025-06-01,Scotland,Paid Search,Standard
+C01779,2024-03-13,North East,Organic Search,Standard
+C01780,2025-04-28,Wales,Paid Social,Premium
+C01781,2024-03-10,North West,Paid Search,Premium
+C01782,2024-10-24,North West,Paid Search,Standard
+C01783,2024-07-11,Scotland,Organic Search,Standard
+C01784,2024-07-24,North West,Paid Search,Premium
+C01785,2024-06-12,North East,Organic Search,Premium
+C01786,2025-09-05,Midlands,Paid Search,Standard
+C01787,2024-10-20,South West,Paid Social,Standard
+C01788,2025-07-11,London,Paid Search,Premium
+C01789,2025-01-13,South East,Affiliate,Standard
+C01790,2025-04-21,Midlands,Direct,Standard
+C01791,2025-04-04,South West,Paid Search,Standard
+C01792,2024-12-19,London,Paid Social,Standard
+C01793,2025-09-05,South East,Organic Search,Standard
+C01794,2024-12-06,Midlands,Paid Search,Standard
+C01795,2024-01-20,Midlands,Email,Standard
+C01796,2024-04-17,London,Paid Search,Standard
+C01797,2024-04-02,North West,Affiliate,Standard
+C01798,2025-06-05,South West,Affiliate,Standard
+C01799,2024-08-23,London,Organic Search,Standard
+C01800,2024-09-11,Wales,Paid Social,Standard
+C01801,2024-06-24,London,Paid Social,Standard
+C01802,2024-10-27,North East,Paid Search,Business
+C01803,2024-04-25,South East,Paid Search,Standard
+C01804,2025-02-07,South East,Paid Social,Standard
+C01805,2024-11-27,North West,Paid Social,Standard
+C01806,2024-07-04,North East,Paid Search,Standard
+C01807,2025-06-09,Midlands,Direct,Standard
+C01808,2025-01-09,Scotland,Email,Standard
+C01809,2024-09-24,Scotland,Email,Standard
+C01810,2025-04-28,North West,Direct,Standard
+C01811,2025-01-21,North West,Paid Search,Standard
+C01812,2024-07-04,London,Organic Search,Standard
+C01813,2024-06-15,North East,Email,Business
+C01814,2024-09-27,Midlands,Paid Social,Premium
+C01815,2025-06-30,South West,Paid Search,Standard
+C01816,2024-10-24,London,Organic Search,Standard
+C01817,2025-08-22,Midlands,Affiliate,Premium
+C01818,2025-06-15,London,Direct,Standard
+C01819,2024-10-29,South West,Email,Premium
+C01820,2025-05-01,London,Affiliate,Standard
+C01821,2025-05-21,London,Affiliate,Standard
+C01822,2024-05-29,Midlands,Paid Search,Standard
+C01823,2025-09-19,Midlands,Email,Standard
+C01824,2025-10-02,South West,Paid Social,Standard
+C01825,2024-06-23,South East,Direct,Standard
+C01826,2025-06-07,South East,Affiliate,Standard
+C01827,2025-02-16,South East,Paid Social,Premium
+C01828,2024-03-19,South East,Paid Social,Standard
+C01829,2025-01-16,London,Organic Search,Business
+C01830,2024-01-27,Midlands,Paid Social,Premium
+C01831,2024-02-21,Scotland,Organic Search,Standard
+C01832,2025-11-04,London,Affiliate,Standard
+C01833,2024-09-24,Scotland,Paid Social,Standard
+C01834,2024-07-08,South East,Organic Search,Standard
+C01835,2025-02-03,North West,Paid Social,Standard
+C01836,2025-03-30,South West,Affiliate,Standard
+C01837,2024-01-03,Midlands,Direct,Standard
+C01838,2025-09-17,South East,Direct,Standard
+C01839,2025-07-03,North West,Email,Premium
+C01840,2024-05-07,South East,Paid Social,Standard
+C01841,2025-09-11,South East,Paid Social,Business
+C01842,2024-08-20,Midlands,Email,Premium
+C01843,2025-02-04,South East,Email,Premium
+C01844,2024-10-28,North West,Email,Premium
+C01845,2024-09-22,Midlands,Affiliate,Standard
+C01846,2024-02-08,Wales,Paid Social,Standard
+C01847,2025-03-11,South East,Email,Standard
+C01848,2024-05-16,North West,Email,Standard
+C01849,2024-08-22,Scotland,Paid Search,Premium
+C01850,2024-03-12,South East,Paid Social,Standard
+C01851,2025-08-22,London,Paid Search,Standard
+C01852,2025-08-21,South East,Direct,Premium
+C01853,2024-06-24,North West,Email,Standard
+C01854,2024-09-29,Scotland,Paid Social,Standard
+C01855,2025-07-07,South West,Paid Search,Standard
+C01856,2025-10-20,Midlands,Organic Search,Standard
+C01857,2025-09-24,London,Paid Social,Standard
+C01858,2024-10-03,Midlands,Organic Search,Standard
+C01859,2024-11-20,North West,Affiliate,Standard
+C01860,2024-01-30,Wales,Paid Social,Standard
+C01861,2025-05-24,North West,Paid Social,Standard
+C01862,2024-08-12,South East,Paid Search,Standard
+C01863,2024-07-07,South West,Email,Standard
+C01864,2024-11-20,London,Email,Premium
+C01865,2025-08-01,North West,Affiliate,Standard
+C01866,2025-01-17,North West,Direct,Standard
+C01867,2025-05-23,North West,Email,Premium
+C01868,2025-03-26,North West,Affiliate,Standard
+C01869,2024-11-20,North West,Email,Standard
+C01870,2024-05-16,South West,Paid Social,Standard
+C01871,2024-07-08,London,Email,Standard
+C01872,2025-07-22,Wales,Organic Search,Premium
+C01873,2025-03-06,North East,Paid Search,Standard
+C01874,2024-08-27,Wales,Direct,Standard
+C01875,2024-11-29,London,Affiliate,Standard
+C01876,2025-04-13,London,Paid Social,Business
+C01877,2024-09-05,Scotland,Direct,Standard
+C01878,2024-07-04,Midlands,Paid Search,Premium
+C01879,2024-11-03,Scotland,Paid Social,Standard
+C01880,2024-11-11,Scotland,Email,Standard
+C01881,2025-03-30,South East,Paid Social,Premium
+C01882,2024-06-03,North West,Paid Search,Standard
+C01883,2025-03-02,North East,Paid Social,Premium
+C01884,2025-07-21,South West,Paid Social,Standard
+C01885,2024-03-31,Midlands,Paid Social,Premium
+C01886,2024-06-21,London,Direct,Premium
+C01887,2025-04-26,London,Paid Social,Standard
+C01888,2024-11-21,South East,Organic Search,Standard
+C01889,2024-04-08,South West,Paid Search,Standard
+C01890,2024-09-11,South West,Affiliate,Standard
+C01891,2024-10-10,South East,Paid Search,Standard
+C01892,2024-05-08,South East,Paid Search,Business
+C01893,2025-03-21,Midlands,Direct,Standard
+C01894,2025-05-11,London,Direct,Standard
+C01895,2025-01-20,South West,Organic Search,Premium
+C01896,2024-04-20,South East,Paid Social,Business
+C01897,2025-10-24,London,Email,Standard
+C01898,2024-08-08,Midlands,Organic Search,Business
+C01899,2024-05-27,South East,Paid Social,Business
+C01900,2024-09-25,Scotland,Paid Search,Premium
+C01901,2024-01-03,South East,Organic Search,Standard
+C01902,2024-04-20,Scotland,Paid Search,Standard
+C01903,2024-09-04,London,Paid Search,Standard
+C01904,2024-04-29,Midlands,Organic Search,Standard
+C01905,2024-12-27,London,Paid Search,Premium
+C01906,2025-07-07,Midlands,Paid Social,Standard
+C01907,2024-07-01,North West,Organic Search,Standard
+C01908,2025-03-01,London,Paid Search,Standard
+C01909,2025-10-06,Midlands,Paid Search,Premium
+C01910,2025-04-04,Wales,Paid Social,Premium
+C01911,2025-08-17,Midlands,Direct,Standard
+C01912,2024-03-15,Midlands,Organic Search,Standard
+C01913,2025-04-24,North West,Affiliate,Standard
+C01914,2024-05-22,South West,Organic Search,Standard
+C01915,2025-10-25,London,Paid Search,Business
+C01916,2024-11-07,North West,Paid Social,Premium
+C01917,2025-09-04,Midlands,Affiliate,Business
+C01918,2025-08-04,North West,Paid Social,Standard
+C01919,2025-10-02,South West,Paid Social,Standard
+C01920,2024-01-21,Scotland,Organic Search,Standard
+C01921,2025-08-01,South East,Email,Standard
+C01922,2024-04-01,Scotland,Direct,Standard
+C01923,2024-01-17,London,Affiliate,Premium
+C01924,2025-05-29,London,Paid Social,Standard
+C01925,2024-03-30,Scotland,Paid Social,Standard
+C01926,2024-10-14,North West,Direct,Premium
+C01927,2024-05-07,Midlands,Organic Search,Standard
+C01928,2025-09-23,North West,Paid Search,Standard
+C01929,2025-09-15,Wales,Email,Standard
+C01930,2025-06-26,South West,Direct,Premium
+C01931,2024-07-19,South East,Organic Search,Standard
+C01932,2025-02-25,Midlands,Organic Search,Premium
+C01933,2024-06-07,London,Paid Social,Business
+C01934,2024-04-07,South West,Paid Search,Standard
+C01935,2024-06-30,North East,Paid Social,Standard
+C01936,2024-07-14,South East,Affiliate,Premium
+C01937,2024-01-30,Scotland,Direct,Business
+C01938,2024-10-07,Scotland,Email,Standard
+C01939,2025-05-01,North West,Direct,Standard
+C01940,2024-11-23,Scotland,Paid Social,Standard
+C01941,2025-10-06,Midlands,Email,Premium
+C01942,2024-07-05,Midlands,Affiliate,Standard
+C01943,2024-01-08,North West,Affiliate,Standard
+C01944,2024-01-28,London,Email,Standard
+C01945,2025-09-28,London,Affiliate,Standard
+C01946,2024-01-30,Midlands,Paid Search,Standard
+C01947,2025-10-11,Wales,Paid Social,Standard
+C01948,2025-05-31,Midlands,Affiliate,Standard
+C01949,2025-04-02,South East,Direct,Standard
+C01950,2025-09-14,London,Direct,Standard
+C01951,2025-10-31,Midlands,Organic Search,Premium
+C01952,2024-12-14,London,Paid Social,Standard
+C01953,2024-07-29,London,Paid Social,Standard
+C01954,2024-10-22,North West,Organic Search,Standard
+C01955,2025-02-01,London,Paid Search,Standard
+C01956,2025-09-14,North East,Email,Standard
+C01957,2024-05-02,South West,Affiliate,Premium
+C01958,2024-09-27,London,Paid Social,Standard
+C01959,2025-06-13,North East,Organic Search,Standard
+C01960,2024-12-12,London,Direct,Standard
+C01961,2025-02-04,Wales,Organic Search,Standard
+C01962,2024-02-23,Scotland,Affiliate,Standard
+C01963,2025-03-25,North West,Direct,Standard
+C01964,2024-10-29,North East,Organic Search,Premium
+C01965,2025-05-23,South East,Paid Social,Premium
+C01966,2025-01-19,London,Direct,Standard
+C01967,2024-12-25,South West,Email,Standard
+C01968,2024-06-12,London,Email,Standard
+C01969,2024-07-01,North West,Affiliate,Standard
+C01970,2024-04-16,London,Direct,Premium
+C01971,2025-08-19,South East,Paid Social,Premium
+C01972,2025-03-19,London,Organic Search,Premium
+C01973,2025-02-26,Scotland,Organic Search,Standard
+C01974,2025-04-10,London,Affiliate,Standard
+C01975,2025-01-10,Midlands,Paid Search,Standard
+C01976,2025-04-03,Scotland,Paid Social,Standard
+C01977,2025-01-19,South East,Paid Search,Standard
+C01978,2024-05-05,South East,Paid Search,Standard
+C01979,2024-05-21,Wales,Email,Standard
+C01980,2024-12-02,North East,Email,Premium
+C01981,2025-06-30,South East,Paid Social,Standard
+C01982,2024-04-05,London,Affiliate,Standard
+C01983,2024-12-25,London,Affiliate,Standard
+C01984,2025-02-15,South West,Organic Search,Standard
+C01985,2025-09-02,U.K.,Affiliate,Standard
+C01986,2024-10-14,United Kingdom,Paid Social,Standard
+C01987,2024-02-23,Scotland,Organic Search,Standard
+C01988,2024-07-25,London,Direct,Standard
+C01989,2024-12-17,North West,Organic Search,Standard
+C01990,2024-06-15,London,Affiliate,Standard
+C01991,2024-05-29,North West,Direct,Standard
+C01992,2025-07-26,South East,Organic Search,Standard
+C01993,2025-07-21,Scotland,Paid Search,Business
+C01994,2025-03-13,Midlands,Affiliate,Standard
+C01995,2024-08-31,North West,Paid Social,Premium
+C01996,2024-01-25,South East,Affiliate,Standard
+C01997,2025-01-07,London,Paid Search,Premium
+C01998,2024-04-18,London,Direct,Premium
+C01999,2025-01-23,South East,Paid Social,Standard
+C02000,2024-03-11,London,Paid Social,Premium
+C02001,2025-07-20,London,Organic Search,Premium
+C02002,2024-04-21,London,Email,Standard
+C02003,2025-09-05,London,Paid Social,Standard
+C02004,2024-06-11,London,Paid Search,Standard
+C02005,2025-06-15,South West,Organic Search,Standard
+C02006,2025-04-13,Midlands,Paid Search,Premium
+C02007,2024-08-10,North West,Paid Social,Standard
+C02008,2024-02-13,North West,Organic Search,Standard
+C02009,2025-05-05,Midlands,Paid Search,Standard
+C02010,2025-10-21,South West,Email,Standard
+C02011,2025-09-13,Scotland,Organic Search,Standard
+C02012,2025-08-07,Scotland,Direct,Standard
+C02013,2025-05-03,North West,Paid Social,Standard
+C02014,2025-01-27,Midlands,Direct,Premium
+C02015,2025-09-17,London,Affiliate,Standard
+C02016,2024-08-12,London,Organic Search,Premium
+C02017,2024-12-13,Scotland,Paid Search,Standard
+C02018,2024-03-26,North West,Paid Search,Standard
+C02019,2024-06-06,South West,Email,Standard
+C02020,2025-01-12,Midlands,Paid Search,Standard
+C02021,2025-07-27,South East,Paid Social,Standard
+C02022,2024-04-15,Scotland,Email,Standard
+C02023,2025-06-14,Midlands,Organic Search,Premium
+C02024,2024-11-21,North West,Organic Search,Premium
+C02025,2025-03-20,North West,Paid Social,Premium
+C02026,2025-08-24,London,Paid Search,Premium
+C02027,2025-08-20,Wales,Organic Search,Standard
+C02028,2024-12-04,Midlands,Paid Search,Standard
+C02029,2025-05-21,North West,Organic Search,Standard
+C02030,2024-12-08,South West,Organic Search,Standard
+C02031,2025-10-26,Midlands,Email,Standard
+C02032,2025-07-01,London,Direct,Standard
+C02033,2024-03-13,South East,Direct,Standard
+C02034,2024-08-28,London,Organic Search,Premium
+C02035,2025-07-12,South West,Paid Social,Standard
+C02036,2024-08-12,North West,Paid Search,Standard
+C02037,2024-06-07,South East,Organic Search,Standard
+C02038,2025-01-12,South East,Paid Search,Standard
+C02039,2024-10-16,Wales,Organic Search,Standard
+C02040,2025-11-06,Midlands,Direct,Premium
+C02041,2025-07-19,South West,Affiliate,Standard
+C02042,2025-01-06,South East,Affiliate,Standard
+C02043,2025-04-02,South East,Paid Search,Premium
+C02044,2024-02-19,London,Paid Social,Standard
+C02045,2024-04-12,South West,Organic Search,Standard
+C02046,2025-05-13,London,Organic Search,Business
+C02047,2024-12-04,North West,Email,Standard
+C02048,2025-03-20,Midlands,Email,Standard
+C02049,2025-08-13,London,Paid Social,Premium
+C02050,2025-08-05,London,Paid Search,Standard
+C02051,2024-05-05,South West,Direct,Standard
+C02052,2024-02-05,London,Email,Standard
+C02053,2024-01-11,London,Paid Social,Standard
+C02054,2024-04-04,London,Organic Search,Standard
+C02055,2024-06-25,South West,Email,Standard
+C02056,2025-02-21,South West,Paid Social,Standard
+C02057,2024-07-09,London,Paid Social,Premium
+C02058,2024-03-30,South East,Organic Search,Standard
+C02059,2025-10-08,South West,Paid Social,Premium
+C02060,2024-11-06,Midlands,Paid Search,Standard
+C02061,2025-08-27,Midlands,Organic Search,Standard
+C02062,2025-02-11,Scotland,Email,Standard
+C02063,2024-09-24,London,Organic Search,Standard
+C02064,2025-08-13,North West,Organic Search,Standard
+C02065,2025-03-30,Scotland,Email,Premium
+C02066,2024-07-24,Midlands,Email,Standard
+C02067,2024-10-07,London,Direct,Standard
+C02068,2024-12-20,Scotland,Paid Social,Premium
+C02069,2024-11-14,London,Affiliate,Premium
+C02070,2024-12-11,South West,Paid Search,Standard
+C02071,2025-06-20,North West,Organic Search,Standard
+C02072,2025-01-27,Wales,Organic Search,Business
+C02073,2025-07-21,Midlands,Paid Social,Business
+C02074,2024-05-20,Scotland,Paid Social,Standard
+C02075,2025-02-13,London,Organic Search,Standard
+C02076,2025-03-09,Wales,Affiliate,Standard
+C02077,2024-06-07,North West,Email,Premium
+C02078,2024-10-23,Scotland,Direct,Standard
+C02079,2024-08-07,North West,Direct,Standard
+C02080,2024-05-31,North West,Paid Social,Business
+C02081,2025-10-03,South East,Direct,Premium
+C02082,2024-05-11,Scotland,Email,Standard
+C02083,2024-12-30,Scotland,Organic Search,Premium
+C02084,2024-08-06,South East,Organic Search,Standard
+C02085,2025-01-04,Scotland,Email,Premium
+C02086,2024-10-11,London,Email,Standard
+C02087,2024-02-24,South East,Affiliate,Standard
+C02088,2024-06-18,Midlands,Direct,Standard
+C02089,2024-02-18,Midlands,Paid Search,Standard
+C02090,2024-08-01,South East,Organic Search,Standard
+C02091,2024-11-11,Midlands,Email,Standard
+C02092,2024-06-25,North West,Affiliate,Premium
+C02093,2024-06-30,North West,Direct,Premium
+C02094,2024-02-25,North West,Organic Search,Premium
+C02095,2024-09-29,South West,Paid Social,Standard
+C02096,2025-08-05,London,Paid Search,Standard
+C02097,2025-10-21,London,Paid Social,Standard
+C02098,2024-09-15,Midlands,Paid Social,Premium
+C02099,2024-07-30,Scotland,Email,Standard
+C02100,2024-06-10,South West,Email,Standard
+C02101,2025-03-27,Scotland,Paid Search,Premium
+C02102,2025-02-16,South East,Organic Search,Standard
+C02103,2025-08-04,North West,Organic Search,Premium
+C02104,2024-12-03,South East,Email,Standard
+C02105,2025-10-07,Midlands,Email,Premium
+C02106,2024-09-09,South East,Organic Search,Premium
+C02107,2025-06-21,Scotland,Paid Search,Standard
+C02108,2024-09-03,London,Organic Search,Standard
+C02109,2024-02-23,Midlands,Organic Search,Standard
+C02110,2024-02-02,South East,Direct,Standard
+C02111,2025-07-24,London,Paid Social,Standard
+C02112,2024-11-20,Wales,Affiliate,Standard
+C02113,2024-11-19,South West,Email,Standard
+C02114,2025-02-14,Midlands,Direct,Standard
+C02115,2024-10-13,Wales,Paid Search,Standard
+C02116,2025-02-09,North West,Email,Standard
+C02117,2025-08-08,North West,Paid Social,Standard
+C02118,2025-03-18,North West,Organic Search,Standard
+C02119,2024-09-12,South West,Paid Search,Premium
+C02120,2024-04-06,Scotland,Paid Social,Standard
+C02121,2025-09-29,North West,Paid Social,Premium
+C02122,2024-08-24,Midlands,Email,Standard
+C02123,2024-12-11,Midlands,Paid Social,Business
+C02124,2024-08-12,Midlands,Paid Search,Standard
+C02125,2024-07-07,Midlands,Affiliate,Standard
+C02126,2025-03-30,London,Paid Social,Standard
+C02127,2025-04-21,South West,Email,Standard
+C02128,2024-04-25,North West,Direct,Standard
+C02129,2024-07-07,North West,Organic Search,Standard
+C02130,2025-08-02,South East,Affiliate,Standard
+C02131,2024-08-21,South East,Paid Social,Standard
+C02132,2024-03-13,Wales,Paid Search,Standard
+C02133,2024-01-24,South West,Paid Social,Premium
+C02134,2025-07-18,London,Email,Standard
+C02135,2024-01-22,Midlands,Email,Premium
+C02136,2025-03-11,London,Affiliate,Premium
+C02137,2024-08-08,South West,Affiliate,Business
+C02138,2024-06-12,South East,Paid Search,Standard
+C02139,2024-01-22,South West,Email,Standard
+C02140,2025-09-03,Scotland,Paid Social,Standard
+C02141,2024-04-26,Wales,Email,Premium
+C02142,2024-10-15,Midlands,Affiliate,Premium
+C02143,2024-02-06,Wales,Paid Search,Standard
+C02144,2025-06-14,North West,Organic Search,Standard
+C02145,2024-10-19,North West,Affiliate,Premium
+C02146,2025-09-18,London,Affiliate,Standard
+C02147,2024-01-17,Wales,Organic Search,Standard
+C02148,2024-05-31,Wales,Email,Standard
+C02149,2025-09-02,South West,Email,Standard
+C02150,2025-10-11,South East,Organic Search,Standard
+C02151,2025-08-16,London,Email,Standard
+C02152,2025-01-08,London,Organic Search,Standard
+C02153,2024-10-10,North East,Direct,Standard
+C02154,2025-01-12,London,Affiliate,Standard
+C02155,2025-08-03,Scotland,Email,Business
+C02156,2024-02-09,Scotland,Paid Search,Standard
+C02157,2024-10-16,North East,Email,Standard
+C02158,2025-08-21,Midlands,Direct,Premium
+C02159,2024-04-11,London,Organic Search,Premium
+C02160,2025-01-07,South West,Paid Search,Premium
+C02161,2025-06-03,Scotland,Organic Search,Premium
+C02162,2024-02-18,North West,Organic Search,Standard
+C02163,2025-03-09,London,Direct,Standard
+C02164,2024-06-15,North West,Paid Social,Standard
+C02165,2024-03-08,North West,Direct,Standard
+C02166,2024-03-26,South East,Email,Standard
+C02167,2024-07-27,South East,Paid Search,Standard
+C02168,2024-07-19,North West,Organic Search,Premium
+C02169,2025-11-03,London,Paid Search,Standard
+C02170,2025-02-26,London,Email,Standard
+C02171,2025-03-26,London,Paid Search,Standard
+C02172,2024-02-01,North West,Paid Social,Standard
+C02173,2024-02-05,South East,Direct,Standard
+C02174,2025-03-30,London,Organic Search,Standard
+C02175,2025-07-28,South East,Paid Search,Standard
+C02176,2024-04-08,North East,Organic Search,Standard
+C02177,2024-09-19,North West,Organic Search,Standard
+C02178,2024-06-27,South West,Direct,Standard
+C02179,2025-08-27,London,Direct,Standard
+C02180,2025-03-21,South West,Paid Social,Premium
+C02181,2025-08-10,South East,Paid Social,Premium
+C02182,2025-10-03,South East,Paid Search,Standard
+C02183,2024-06-30,Midlands,Organic Search,Premium
+C02184,2024-10-29,South West,Affiliate,Premium
+C02185,2025-01-30,Midlands,Organic Search,Premium
+C02186,2024-06-13,Midlands,Organic Search,Premium
+C02187,2025-01-12,South West,Paid Search,Standard
+C02188,2024-02-20,Midlands,Paid Search,Standard
+C02189,2024-07-17,North West,Organic Search,Standard
+C02190,2024-03-11,South East,Organic Search,Standard
+C02191,2024-07-01,North West,Paid Social,Standard
+C02192,2024-11-25,North East,Paid Search,Standard
+C02193,2025-04-06,North West,Affiliate,Standard
+C02194,2024-06-04,North East,Email,Standard
+C02195,2024-06-29,Midlands,Direct,Standard
+C02196,2025-03-25,London,Organic Search,Standard
+C02197,2025-07-28,London,Paid Social,Standard
+C02198,2025-06-16,South East,Paid Search,Premium
+C02199,2024-02-28,Scotland,Paid Search,Standard
+C02200,2024-01-14,London,Paid Search,Standard
+C02201,2024-05-06,North East,Email,Standard
+C02202,2024-12-13,North East,Direct,Standard
+C02203,2024-06-19,Wales,Paid Search,Standard
+C02204,2024-04-30,North West,Paid Social,Standard
+C02205,2024-06-08,Wales,Paid Search,Standard
+C02206,2025-06-13,South East,Paid Social,Standard
+C02207,2025-06-10,North East,Direct,Premium
+C02208,2024-07-04,Midlands,Organic Search,Standard
+C02209,2024-12-25,Wales,Paid Search,Standard
+C02210,2024-03-27,South East,Paid Search,Standard
+C02211,2024-11-07,North East,Paid Search,Standard
+C02212,2025-10-04,North West,Paid Social,Standard
+C02213,2024-09-22,North West,Email,Standard
+C02214,2025-04-06,Midlands,Direct,Standard
+C02215,2024-06-21,London,Email,Standard
+C02216,2025-03-26,Midlands,Paid Search,Standard
+C02217,2024-10-06,London,Organic Search,Standard
+C02218,2025-08-17,North West,Affiliate,Standard
+C02219,2024-09-23,South East,Email,Standard
+C02220,2024-09-16,North West,Organic Search,Standard
+C02221,2025-01-06,South West,Organic Search,Standard
+C02222,2024-08-14,London,Paid Search,Standard
+C02223,2025-10-08,London,Direct,Standard
+C02224,2025-09-16,London,Paid Social,Standard
+C02225,2025-01-12,South East,Direct,Standard
+C02226,2024-03-17,Scotland,Direct,Premium
+C02227,2024-11-08,South East,Affiliate,Standard
+C02228,2025-10-19,Midlands,Organic Search,Standard
+C02229,2025-10-14,South East,Paid Search,Premium
+C02230,2025-08-03,South East,Email,Standard
+C02231,2024-09-11,South East,Direct,Standard
+C02232,2024-02-27,Wales,Paid Social,Standard
+C02233,2025-11-20,North West,Affiliate,Business
+C02234,2025-01-18,Scotland,Paid Search,Standard
+C02235,2025-08-01,Wales,Email,Standard
+C02236,2025-08-27,London,Paid Search,Standard
+C02237,2025-06-21,South East,Organic Search,Business
+C02238,2025-01-21,South East,Direct,Business
+C02239,2025-08-28,North West,Paid Search,Standard
+C02240,2025-11-11,South West,Organic Search,Business
+C02241,2025-07-18,London,Affiliate,Standard
+C02242,2024-06-09,London,Email,Standard
+C02243,2024-04-07,London,Paid Social,Business
+C02244,2024-07-17,London,Direct,Standard
+C02245,2025-09-14,Midlands,Affiliate,Standard
+C02246,2025-03-26,North West,Direct,Standard
+C02247,2024-08-04,Midlands,Organic Search,Premium
+C02248,2025-09-26,Midlands,Paid Search,Premium
+C02249,2024-08-03,Scotland,Organic Search,Premium
+C02250,2024-03-20,North West,Organic Search,Standard
+C02251,2025-06-11,London,Paid Search,Standard
+C02252,2024-09-25,London,Organic Search,Standard
+C02253,2024-05-18,Midlands,Email,Standard
+C02254,2024-05-14,London,Email,Standard
+C02255,2025-04-27,North East,Direct,Business
+C02256,2025-04-14,Scotland,Paid Social,Premium
+C02257,2025-06-27,South East,Organic Search,Standard
+C02258,2025-02-11,North West,Direct,Standard
+C02259,2025-04-17,Scotland,Direct,Premium
+C02260,2025-10-10,South West,Email,Standard
+C02261,2025-01-09,Scotland,Organic Search,Standard
+C02262,2025-01-25,Midlands,Direct,Standard
+C02263,2024-12-12,London,Affiliate,Standard
+C02264,2024-07-29,North West,Direct,Standard
+C02265,2025-01-30,Midlands,Organic Search,Standard
+C02266,2024-06-18,North East,Paid Search,Standard
+C02267,2024-09-06,South West,Email,Standard
+C02268,2025-04-27,South East,Affiliate,Standard
+C02269,2024-02-20,London,Email,Premium
+C02270,2025-06-20,South East,Paid Search,Standard
+C02271,2024-01-10,North West,Paid Search,Standard
+C02272,2024-07-18,London,Affiliate,Standard
+C02273,2024-04-24,Midlands,Paid Social,Premium
+C02274,2025-05-06,Scotland,Organic Search,Standard
+C02275,2025-04-03,South East,Email,Standard
+C02276,2024-10-01,Scotland,Paid Search,Business
+C02277,2025-09-13,London,Organic Search,Standard
+C02278,2024-03-10,South West,Organic Search,Standard
+C02279,2025-09-06,North West,Paid Search,Standard
+C02280,2025-10-08,London,Paid Search,Standard
+C02281,2024-07-28,North East,Paid Search,Premium
+C02282,2024-10-30,South West,Paid Search,Standard
+C02283,2025-01-21,London,Organic Search,Standard
+C02284,2024-02-14,London,Paid Social,Premium
+C02285,2024-04-14,South East,Affiliate,Standard
+C02286,2025-06-11,North West,Paid Search,Premium
+C02287,2024-04-05,London,Affiliate,Standard
+C02288,2024-01-28,South East,Organic Search,Standard
+C02289,2025-08-14,North West,Paid Social,Standard
+C02290,2025-03-11,Scotland,Direct,Premium
+C02291,2025-03-21,Scotland,Paid Search,Business
+C02292,2025-04-20,London,Affiliate,Standard
+C02293,2024-12-12,Midlands,Paid Social,Business
+C02294,2024-08-16,South East,Email,Standard
+C02295,2024-09-11,South West,Paid Search,Standard
+C02296,2024-12-10,Scotland,Affiliate,Standard
+C02297,2025-05-09,South East,Email,Standard
+C02298,2024-08-04,London,Affiliate,Premium
+C02299,2025-09-11,North East,Affiliate,Standard
+C02300,2025-09-18,Scotland,Organic Search,Standard
+C02301,2024-05-31,South West,Paid Search,Standard
+C02302,2025-11-03,South East,Paid Social,Business
+C02303,2024-12-04,Midlands,Paid Search,Standard
+C02304,2025-01-10,London,Direct,Standard
+C02305,2024-03-23,South East,Direct,Business
+C02306,2024-03-27,Wales,Paid Search,Premium
+C02307,2025-01-06,London,Email,Standard
+C02308,2024-08-17,North West,Direct,Premium
+C02309,2025-08-20,Scotland,Paid Search,Standard
+C02310,2025-03-20,South East,Direct,Standard
+C02311,2025-06-26,London,Email,Standard
+C02312,2024-02-05,Scotland,Affiliate,Standard
+C02313,2024-08-25,North West,Direct,Premium
+C02314,2024-07-13,South East,Organic Search,Standard
+C02315,2025-02-13,South East,Paid Social,Standard
+C02316,2024-02-19,London,Paid Social,Premium
+C02317,2025-03-03,London,Affiliate,Standard
+C02318,2025-02-16,Scotland,Organic Search,Standard
+C02319,2024-05-20,South East,Paid Social,Premium
+C02320,2024-03-14,South East,Paid Search,Standard
+C02321,2025-06-07,South East,Paid Social,Standard
+C02322,2025-06-18,South West,Paid Social,Business
+C02323,2024-04-04,South East,Paid Search,Premium
+C02324,2024-09-21,North West,Paid Search,Standard
+C02325,2025-05-28,Scotland,Email,Premium
+C02326,2024-05-21,London,Direct,Standard
+C02327,2025-02-12,Midlands,Paid Social,Standard
+C02328,2025-07-28,Midlands,Paid Social,Standard
+C02329,2024-11-11,London,Paid Social,Standard
+C02330,2025-06-23,South West,Paid Search,Standard
+C02331,2024-02-20,South East,Paid Social,Standard
+C02332,2025-09-30,London,Paid Social,Premium
+C02333,2024-07-24,Midlands,Paid Search,Premium
+C02334,2024-01-12,North West,Organic Search,Standard
+C02335,2024-01-05,Wales,Organic Search,Business
+C02336,2025-03-31,South East,Direct,Standard
+C02337,2025-03-19,South East,Paid Social,Premium
+C02338,2025-03-25,North West,Email,Standard
+C02339,2024-05-06,London,Direct,Standard
+C02340,2025-08-21,South West,Direct,Standard
+C02341,2024-09-19,South West,Organic Search,Standard
+C02342,2025-05-23,South East,Paid Search,Standard
+C02343,2024-10-19,North West,Organic Search,Standard
+C02344,2025-07-03,Scotland,Direct,Standard
+C02345,2025-06-02,North West,Paid Search,Premium
+C02346,2024-05-30,South West,Paid Search,Standard
+C02347,2025-10-27,Midlands,Paid Search,Standard
+C02348,2025-02-02,Midlands,Direct,Premium
+C02349,2024-12-20,South West,Organic Search,Standard
+C02350,2024-11-20,London,Organic Search,Standard
+C02351,2024-11-05,Midlands,Direct,Standard
+C02352,2025-03-26,Wales,Affiliate,Standard
+C02353,2025-07-20,North East,Affiliate,Standard
+C02354,2025-08-09,Midlands,Organic Search,Standard
+C02355,2024-04-21,North East,Paid Search,Standard
+C02356,2025-05-16,London,Paid Social,Standard
+C02357,2025-03-03,Wales,Email,Standard
+C02358,2024-02-19,Midlands,Email,Premium
+C02359,2024-06-27,North East,Organic Search,Standard
+C02360,2024-05-22,South West,Paid Social,Premium
+C02361,2024-04-10,London,Affiliate,Standard
+C02362,2024-03-11,Scotland,Paid Social,Standard
+C02363,2025-01-13,North West,Paid Search,Standard
+C02364,2024-11-24,South West,Paid Social,Standard
+C02365,2025-05-15,London,Paid Search,Standard
+C02366,2025-03-11,London,Direct,Premium
+C02367,2025-06-10,Wales,Email,Standard
+C02368,2025-11-18,Scotland,Affiliate,Standard
+C02369,2024-05-10,North West,Paid Search,Standard
+C02370,2024-07-28,South West,Email,Standard
+C02371,2024-08-26,South West,Organic Search,Premium
+C02372,2025-06-30,South East,Affiliate,Standard
+C02373,2025-03-23,Midlands,Affiliate,Business
+C02374,2024-09-09,London,Paid Social,Standard
+C02375,2024-12-27,South East,Organic Search,Standard
+C02376,2024-07-25,South East,Organic Search,Premium
+C02377,2024-10-11,London,Paid Social,Standard
+C02378,2024-02-17,South West,Paid Social,Standard
+C02379,2025-06-20,South West,Paid Search,Standard
+C02380,2024-03-17,North East,Organic Search,Standard
+C02381,2025-04-02,South East,Direct,Business
+C02382,2024-02-09,North West,Paid Search,Standard
+C02383,2024-10-07,Scotland,Organic Search,Premium
+C02384,2025-09-02,South East,Organic Search,Standard
+C02385,2024-08-07,South East,Paid Search,Premium
+C02386,2025-01-27,Wales,Paid Social,Standard
+C02387,2025-08-10,North West,Paid Social,Business
+C02388,2025-10-13,Scotland,Paid Social,Premium
+C02389,2024-11-27,South East,Email,Standard
+C02390,2025-09-20,Scotland,Paid Search,Standard
+C02391,2024-12-26,South East,Direct,Business
+C02392,2025-10-04,Scotland,Direct,Standard
+C02393,2025-02-06,London,Paid Search,Standard
+C02394,2025-08-01,Wales,Email,Premium
+C02395,2025-06-09,North West,Organic Search,Standard
+C02396,2024-05-16,London,Paid Search,Standard
+C02397,2025-08-29,North West,Paid Search,Standard
+C02398,2024-02-12,Midlands,Affiliate,Standard
+C02399,2024-12-19,North East,Paid Search,Standard
+C02400,2025-04-23,London,Paid Social,Business
+C02401,2025-04-17,Scotland,Email,Standard
+C02402,2024-05-01,Midlands,Paid Social,Business
+C02403,2024-09-11,North West,Paid Social,Standard
+C02404,2025-03-26,Midlands,Email,Standard
+C02405,2024-01-24,North West,Paid Search,Standard
+C02406,2024-04-08,Scotland,Paid Search,Standard
+C02407,2025-01-23,North West,Paid Search,Standard
+C02408,2025-01-28,North West,Organic Search,Standard
+C02409,2025-07-21,South East,Email,Premium
+C02410,2024-02-18,Midlands,Organic Search,Standard
+C02411,2025-01-29,London,Affiliate,Premium
+C02412,2025-01-11,Midlands,Paid Search,Standard
+C02413,2024-01-02,Wales,Email,Standard
+C02414,2025-07-21,Scotland,Paid Social,Standard
+C02415,2025-08-09,North West,Affiliate,Premium
+C02416,2025-01-26,London,Email,Standard
+C02417,2024-02-12,North West,Paid Search,Standard
+C02418,2025-01-28,London,Direct,Standard
+C02419,2024-07-08,South East,Organic Search,Standard
+C02420,2024-02-08,Scotland,Organic Search,Standard
+C02421,2024-06-21,South East,Direct,Standard
+C02422,2024-11-29,Scotland,Paid Search,Standard
+C02423,2024-07-09,Scotland,Paid Search,Standard
+C02424,2024-08-02,London,Email,Standard
+C02425,2024-06-01,Wales,Affiliate,Standard
+C02426,2024-01-29,South East,Paid Social,Premium
+C02427,2024-09-21,London,Email,Premium
+C02428,2025-05-18,Midlands,Direct,Business
+C02429,2024-01-13,South East,Direct,Standard
+C02430,2025-09-11,Midlands,Email,Premium
+C02431,2024-01-30,South West,Direct,Standard
+C02432,2025-09-20,Scotland,Organic Search,Standard
+C02433,2025-08-20,Midlands,Paid Social,Business
+C02434,2025-02-20,South East,Organic Search,Standard
+C02435,2025-11-06,London,Paid Search,Standard
+C02436,2025-01-10,London,Organic Search,Standard
+C02437,2025-09-20,Scotland,Paid Search,Premium
+C02438,2024-10-12,North West,Paid Social,Premium
+C02439,2024-10-13,Scotland,Paid Search,Standard
+C02440,2024-04-24,North West,Direct,Standard
+C02441,2025-08-26,Scotland,Affiliate,Standard
+C02442,2024-09-15,Midlands,Organic Search,Standard
+C02443,2024-01-11,Midlands,Email,Premium
+C02444,2025-04-10,Scotland,Paid Social,Standard
+C02445,2024-12-18,Midlands,Affiliate,Standard
+C02446,2025-06-01,Scotland,Organic Search,Premium
+C02447,2025-05-11,South East,Email,Standard
+C02448,2025-09-12,South East,Email,Standard
+C02449,2024-06-12,Midlands,Direct,Standard
+C02450,2024-01-15,London,Direct,Business
+C02451,2025-02-04,North West,Paid Search,Standard
+C02452,2024-11-27,South East,Paid Search,Standard
+C02453,2024-08-14,Midlands,Email,Standard
+C02454,2025-05-14,Scotland,Direct,Standard
+C02455,2024-09-23,South East,Organic Search,Standard
+C02456,2025-02-14,London,Paid Social,Business
+C02457,2025-10-21,South East,Affiliate,Standard
+C02458,2024-07-18,Scotland,Paid Social,Standard
+C02459,2025-07-05,London,Organic Search,Standard
+C02460,2025-06-29,London,Email,Standard
+C02461,2025-04-14,Scotland,Organic Search,Premium
+C02462,2025-03-27,Wales,Affiliate,Standard
+C02463,2024-04-27,North West,Paid Search,Premium
+C02464,2025-04-17,South West,Email,Standard
+C02465,2024-03-11,Midlands,Email,Standard
+C02466,2024-08-19,South East,Email,Standard
+C02467,2024-04-12,North West,Email,Standard
+C02468,2025-10-23,North West,Email,Standard
+C02469,2024-04-14,London,Paid Search,Standard
+C02470,2024-05-19,Midlands,Email,Standard
+C02471,2025-04-04,South East,Email,Premium
+C02472,2025-02-21,North West,Direct,Premium
+C02473,2024-09-10,Scotland,Paid Social,Standard
+C02474,2025-11-09,Scotland,Organic Search,Standard
+C02475,2025-04-29,North East,Organic Search,Standard
+C02476,2024-03-07,South East,Paid Social,Standard
+C02477,2024-04-07,South East,Organic Search,Standard
+C02478,2025-03-13,Midlands,Affiliate,Standard
+C02479,2024-11-19,North West,Paid Social,Premium
+C02480,2024-05-06,London,Organic Search,Standard
+C02481,2025-05-08,North West,Paid Search,Premium
+C02482,2025-06-03,North West,Paid Social,Standard
+C02483,2025-07-30,London,Organic Search,Premium
+C02484,2025-05-06,London,Paid Search,Standard
+C02485,2025-08-02,Wales,Paid Social,Standard
+C02486,2025-10-25,South East,Paid Social,Premium
+C02487,2025-10-13,South West,Affiliate,Standard
+C02488,2025-07-25,London,Paid Social,Standard
+C02489,2024-08-17,London,Paid Search,Standard
+C02490,2025-08-15,North East,Paid Search,Standard
+C02491,2024-09-13,London,Paid Search,Premium
+C02492,2024-10-03,Midlands,Paid Social,Standard
+C02493,2025-06-03,London,Direct,Standard
+C02494,2024-06-25,North West,Organic Search,Standard
+C02495,2024-02-07,North West,Email,Standard
+C02496,2025-06-15,North West,Organic Search,Standard
+C02497,2024-12-13,Wales,Paid Search,Standard
+C02498,2025-06-14,Wales,Email,Premium
+C02499,2025-10-25,London,Direct,Standard
+C02500,2024-05-19,South East,Direct,Premium
+C02501,2025-06-20,Scotland,Email,Standard
+C02502,2024-11-06,North West,Email,Standard
+C02503,2024-08-16,London,Organic Search,Standard
+C02504,2025-06-23,Scotland,Paid Search,Standard
+C02505,2024-09-11,South West,Paid Social,Premium
+C02506,2025-03-23,North West,Paid Search,Standard
+C02507,2024-06-13,Midlands,Paid Social,Standard
+C02508,2025-09-29,North East,Email,Business
+C02509,2024-06-02,North West,Paid Search,Standard
+C02510,2024-07-03,South East,Email,Standard
+C02511,2024-11-25,South West,Email,Standard
+C02512,2024-08-26,London,Paid Search,Standard
+C02513,2024-11-09,Scotland,Affiliate,Standard
+C02514,2025-05-01,South East,Direct,Business
+C02515,2024-07-03,London,Email,Standard
+C02516,2024-04-11,London,Paid Search,Premium
+C02517,2025-09-19,North West,Organic Search,Standard
+C02518,2025-04-09,Scotland,Affiliate,Standard
+C02519,2024-01-21,Midlands,Paid Social,Standard
+C02520,2025-07-19,Midlands,Paid Search,Standard
+C02521,2024-05-16,South East,Affiliate,Standard
+C02522,2025-05-12,London,Paid Search,Standard
+C02523,2024-12-11,London,Organic Search,Standard
+C02524,2025-03-12,London,Direct,Standard
+C02525,2024-10-22,South West,Organic Search,Premium
+C02526,2025-07-18,London,Affiliate,Standard
+C02527,2024-08-12,South East,Paid Social,Standard
+C02528,2024-07-02,North East,Direct,Standard
+C02529,2025-09-16,South West,Email,Standard
+C02530,2024-11-23,Midlands,Paid Search,Business
+C02531,2025-08-05,South East,Affiliate,Standard
+C02532,2024-04-24,North West,Email,Premium
+C02533,2025-05-17,North West,Affiliate,Standard
+C02534,2025-06-28,Midlands,Paid Search,Premium
+C02535,2025-07-06,Midlands,Email,Standard
+C02536,2025-07-09,South East,Paid Social,Standard
+C02537,2024-10-25,Scotland,Paid Social,Standard
+C02538,2025-11-09,South West,Paid Social,Standard
+C02539,2024-02-05,Midlands,Paid Search,Standard
+C02540,2025-04-14,Midlands,Paid Social,Standard
+C02541,2025-11-16,South East,Paid Search,Standard
+C02542,2025-05-01,North East,Paid Search,Business
+C02543,2024-02-20,South East,Organic Search,Standard
+C02544,2024-02-29,South West,Direct,Standard
+C02545,2025-07-26,South West,Affiliate,Standard
+C02546,2024-04-03,Scotland,Email,Premium
+C02547,2024-05-11,Midlands,Organic Search,Standard
+C02548,2025-02-19,South East,Direct,Standard
+C02549,2025-02-18,London,Direct,Premium
+C02550,2025-03-15,London,Email,Standard
+C02551,2024-08-22,Midlands,Email,Standard
+C02552,2025-02-24,South East,Paid Search,Standard
+C02553,2025-04-22,Wales,Organic Search,Standard
+C02554,2025-01-21,South West,Paid Social,Premium
+C02555,2025-06-27,Midlands,Organic Search,Business
+C02556,2024-05-07,Midlands,Organic Search,Standard
+C02557,2024-05-17,North West,Paid Social,Standard
+C02558,2025-05-12,North West,Paid Search,Standard
+C02559,2024-04-28,London,Affiliate,Standard
+C02560,2024-01-29,North West,Email,Standard
+C02561,2025-07-17,London,Affiliate,Standard
+C02562,2025-01-13,Wales,Paid Social,Standard
+C02563,2024-09-17,Wales,Direct,Standard
+C02564,2025-02-19,London,Paid Social,Standard
+C02565,2025-07-30,Scotland,Paid Search,Standard
+C02566,2024-01-23,Midlands,Email,Standard
+C02567,2024-03-26,London,Direct,Standard
+C02568,2025-08-28,South East,Email,Standard
+C02569,2024-03-31,London,Email,Premium
+C02570,2024-02-08,South East,Paid Social,Standard
+C02571,2024-04-20,North West,Affiliate,Standard
+C02572,2025-06-04,Midlands,Paid Search,Standard
+C02573,2025-11-14,North West,Organic Search,Standard
+C02574,2024-06-17,London,Paid Search,Standard
+C02575,2024-12-27,Midlands,Paid Social,Standard
+C02576,2025-01-10,Scotland,Organic Search,Standard
+C02577,2025-05-26,Midlands,Affiliate,Standard
+C02578,2025-05-04,Midlands,Direct,Premium
+C02579,2024-02-21,London,Paid Search,Standard
+C02580,2024-11-27,Midlands,Direct,Standard
+C02581,2024-05-01,North West,Organic Search,Standard
+C02582,2025-06-11,South East,Paid Search,Standard
+C02583,2025-07-11,North West,Organic Search,Standard
+C02584,2024-12-08,Midlands,Paid Search,Standard
+C02585,2025-01-19,Midlands,Email,Standard
+C02586,2025-05-25,London,Direct,Standard
+C02587,2024-11-22,South East,Paid Social,Premium
+C02588,2025-11-02,South West,Affiliate,Business
+C02589,2025-10-20,Scotland,Organic Search,Premium
+C02590,2024-01-20,Midlands,Paid Search,Standard
+C02591,2024-12-10,London,Paid Social,Standard
+C02592,2024-05-08,Scotland,Organic Search,Standard
+C02593,2025-11-08,South East,Affiliate,Standard
+C02594,2025-10-23,North West,Paid Social,Premium
+C02595,2024-11-16,Wales,Affiliate,Standard
+C02596,2025-06-11,Midlands,Affiliate,Business
+C02597,2025-10-18,Scotland,Affiliate,Standard
+C02598,2024-01-27,South West,Organic Search,Premium
+C02599,2024-08-01,North East,Direct,Business
+C02600,2024-05-07,Midlands,Direct,Standard
+C02601,2025-02-09,North West,Paid Search,Standard
+C02602,2025-09-29,South West,Paid Search,Standard
+C02603,2025-05-16,North West,Paid Social,Standard
+C02604,2025-02-20,South East,Paid Search,Standard
+C02605,2024-06-16,South East,Paid Search,Premium
+C02606,2024-09-07,Midlands,Paid Social,Standard
+C02607,2025-05-01,South East,Direct,Standard
+C02608,2024-02-28,South East,Direct,Standard
+C02609,2024-10-09,South East,Paid Search,Standard
+C02610,2024-11-17,South East,Email,Standard
+C02611,2025-04-24,South East,Email,Standard
+C02612,2024-01-29,London,Paid Social,Standard
+C02613,2025-06-15,South West,Email,Standard
+C02614,2025-06-12,London,Organic Search,Standard
+C02615,2024-09-21,South West,Organic Search,Premium
+C02616,2024-04-25,North East,Affiliate,Premium
+C02617,2024-04-12,South East,Paid Search,Standard
+C02618,2025-01-03,South East,Paid Search,Standard
+C02619,2024-06-04,North West,Email,Standard
+C02620,2024-03-11,South East,Direct,Premium
+C02621,2025-09-27,South East,Paid Search,Standard
+C02622,2024-12-01,South West,Email,Standard
+C02623,2024-12-25,South West,Paid Search,Standard
+C02624,2024-02-16,London,Organic Search,Standard
+C02625,2024-10-15,South East,Paid Search,Premium
+C02626,2024-07-06,South East,Direct,Standard
+C02627,2025-06-23,North East,Paid Social,Standard
+C02628,2025-03-01,North West,Organic Search,Standard
+C02629,2025-10-07,South East,Paid Search,Standard
+C02630,2025-07-06,London,Email,Standard
+C02631,2024-03-07,London,Paid Social,Standard
+C02632,2024-08-10,North East,Email,Premium
+C02633,2025-02-14,South West,Email,Standard
+C02634,2025-10-09,North West,Paid Search,Standard
+C02635,2024-10-19,South East,Affiliate,Standard
+C02636,2024-10-19,Scotland,Affiliate,Standard
+C02637,2025-11-15,South East,Organic Search,Standard
+C02638,2024-06-12,Midlands,Paid Social,Standard
+C02639,2024-12-19,South East,Paid Search,Premium
+C02640,2024-10-28,North West,Paid Search,Standard
+C02641,2024-08-04,South West,Paid Search,Standard
+C02642,2025-10-19,South West,Organic Search,Premium
+C02643,2025-09-13,London,Paid Social,Standard
+C02644,2024-05-24,North West,Affiliate,Premium
+C02645,2024-07-15,North East,Organic Search,Standard
+C02646,2025-10-28,Midlands,Paid Social,Standard
+C02647,2024-10-05,South East,Paid Search,Premium
+C02648,2025-06-09,London,Organic Search,Standard
+C02649,2024-11-08,London,Email,Standard
+C02650,2024-03-23,South East,Affiliate,Business
+C02651,2025-09-04,North East,Email,Standard
+C02652,2025-06-29,North West,Affiliate,Premium
+C02653,2025-05-07,North West,Organic Search,Standard
+C02654,2024-09-01,South West,Email,Standard
+C02655,2025-07-29,Scotland,Paid Search,Standard
+C02656,2025-03-21,London,Paid Search,Premium
+C02657,2024-11-05,London,Email,Standard
+C02658,2025-03-02,Midlands,Organic Search,Premium
+C02659,2024-06-14,North West,Direct,Business
+C02660,2024-03-10,South West,Organic Search,Standard
+C02661,2024-03-19,North West,Organic Search,Standard
+C02662,2024-08-09,North West,Paid Social,Standard
+C02663,2024-08-07,Scotland,Paid Social,Business
+C02664,2024-02-28,Scotland,Email,Standard
+C02665,2024-12-13,Midlands,Paid Search,Standard
+C02666,2025-04-08,Midlands,Email,Standard
+C02667,2025-05-27,North West,Paid Social,Standard
+C02668,2025-10-26,South East,Paid Search,Standard
+C02669,2025-05-19,London,Organic Search,Standard
+C02670,2024-03-06,Wales,Organic Search,Standard
+C02671,2024-09-17,North East,Paid Search,Premium
+C02672,2025-08-11,South West,Paid Social,Standard
+C02673,2024-08-16,South East,Organic Search,Premium
+C02674,2024-02-25,London,Organic Search,Standard
+C02675,2024-04-25,Midlands,Paid Social,Standard
+C02676,2024-12-02,South West,Paid Search,Standard
+C02677,2024-03-18,South East,Paid Search,Standard
+C02678,2024-10-17,Midlands,Organic Search,Standard
+C02679,2024-10-18,Midlands,Direct,Standard
+C02680,2025-08-27,Scotland,Email,Standard
+C02681,2024-08-12,Midlands,Paid Search,Standard
+C02682,2025-08-30,Wales,Paid Search,Premium
+C02683,2025-05-30,Scotland,Paid Social,Standard
+C02684,2024-03-30,South West,Paid Search,Standard
+C02685,2025-02-14,South East,Affiliate,Standard
+C02686,2025-09-07,South West,Paid Search,Premium
+C02687,2025-02-28,Scotland,Email,Premium
+C02688,2025-07-05,South West,Organic Search,Standard
+C02689,2025-01-22,South East,Paid Search,Standard
+C02690,2024-11-27,South West,Organic Search,Standard
+C02691,2024-08-05,Wales,Affiliate,Business
+C02692,2025-01-28,North West,Email,Standard
+C02693,2024-02-01,Midlands,Affiliate,Standard
+C02694,2025-08-29,North West,Email,Standard
+C02695,2024-12-28,South West,Affiliate,Premium
+C02696,2024-02-13,South West,Direct,Standard
+C02697,2025-04-30,London,Direct,Standard
+C02698,2025-03-11,South West,Organic Search,Premium
+C02699,2024-02-13,Midlands,Paid Search,Standard
+C02700,2024-07-20,London,Paid Social,Premium
+C02701,2025-04-23,South East,Email,Standard
+C02702,2025-05-23,South East,Affiliate,Standard
+C02703,2024-02-13,South West,Organic Search,Standard
+C02704,2025-02-09,South East,Affiliate,Standard
+C02705,2025-08-20,South East,Organic Search,Premium
+C02706,2025-06-23,South West,Organic Search,Premium
+C02707,2025-02-06,Midlands,Direct,Standard
+C02708,2025-07-19,Scotland,Direct,Standard
+C02709,2025-10-30,North West,Affiliate,Standard
+C02710,2024-12-14,North West,Paid Search,Standard
+C02711,2024-08-20,Midlands,Paid Social,Standard
+C02712,2024-03-28,London,Direct,Standard
+C02713,2024-11-05,North East,Email,Standard
+C02714,2025-08-22,Scotland,Paid Search,Standard
+C02715,2025-07-06,Scotland,Paid Social,Standard
+C02716,2024-01-18,South East,Paid Search,Standard
+C02717,2024-01-24,South East,Paid Social,Premium
+C02718,2024-04-01,Scotland,Organic Search,Standard
+C02719,2024-12-10,North West,Paid Search,Standard
+C02720,2024-03-11,Wales,Direct,Standard
+C02721,2025-05-13,London,Direct,Premium
+C02722,2024-04-06,North West,Organic Search,Premium
+C02723,2025-07-04,South West,Paid Search,Premium
+C02724,2024-10-14,Midlands,Paid Search,Standard
+C02725,2024-08-29,Midlands,Paid Search,Standard
+C02726,2025-10-23,Scotland,Direct,Premium
+C02727,2025-09-15,Scotland,Affiliate,Premium
+C02728,2024-10-09,South East,Affiliate,Premium
+C02729,2024-02-08,North East,Paid Search,Standard
+C02730,2025-06-13,Midlands,Email,Standard
+C02731,2025-07-09,Scotland,Affiliate,Standard
+C02732,2024-02-17,London,Organic Search,Standard
+C02733,2024-12-20,London,Organic Search,Standard
+C02734,2024-01-24,South East,Email,Business
+C02735,2025-03-30,Wales,Email,Premium
+C02736,2025-09-20,London,Paid Social,Standard
+C02737,2025-09-10,London,Organic Search,Standard
+C02738,2024-05-09,London,Organic Search,Standard
+C02739,2024-06-22,London,Paid Social,Standard
+C02740,2024-05-09,Midlands,Direct,Standard
+C02741,2025-09-10,London,Paid Social,Standard
+C02742,2025-05-18,North West,Paid Social,Business
+C02743,2025-01-14,Midlands,Affiliate,Standard
+C02744,2024-08-03,London,Paid Social,Standard
+C02745,2025-03-18,Midlands,Paid Social,Standard
+C02746,2024-12-14,Wales,Email,Business
+C02747,2025-09-06,South East,Paid Search,Standard
+C02748,2025-10-23,Midlands,Organic Search,Standard
+C02749,2024-04-30,London,Organic Search,Standard
+C02750,2025-05-14,Scotland,Email,Standard
+C02751,2025-07-08,North West,Paid Search,Standard
+C02752,2024-05-22,North West,Organic Search,Standard
+C02753,2024-12-11,Wales,Paid Social,Standard
+C02754,2025-01-25,Wales,Affiliate,Standard
+C02755,2024-03-27,South East,Paid Social,Business
+C02756,2025-10-23,North East,Organic Search,Standard
+C02757,2024-10-30,South West,Paid Social,Business
+C02758,2025-09-26,North West,Paid Search,Standard
+C02759,2024-11-02,North West,Organic Search,Standard
+C02760,2025-08-26,South West,Affiliate,Standard
+C02761,2024-03-20,South East,Direct,Premium
+C02762,2024-08-29,South West,Paid Social,Premium
+C02763,2024-07-21,Wales,Paid Social,Standard
+C02764,2024-04-15,South West,Paid Social,Standard
+C02765,2024-09-28,South East,Email,Standard
+C02766,2025-08-05,Midlands,Affiliate,Premium
+C02767,2025-06-03,Midlands,Direct,Standard
+C02768,2024-03-01,Midlands,Paid Social,Premium
+C02769,2024-01-18,London,Paid Search,Standard
+C02770,2024-12-18,Midlands,Paid Social,Business
+C02771,2024-05-16,South West,Organic Search,Business
+C02772,2025-02-26,Midlands,Email,Premium
+C02773,2025-05-17,Midlands,Organic Search,Standard
+C02774,2025-11-12,Midlands,Organic Search,Standard
+C02775,2024-01-02,South East,Paid Search,Standard
+C02776,2025-09-18,London,Direct,Premium
+C02777,2025-05-06,London,Organic Search,Standard
+C02778,2025-03-24,North West,Organic Search,Premium
+C02779,2025-10-11,South West,Direct,Premium
+C02780,2024-05-04,North West,Paid Search,Premium
+C02781,2024-06-06,North West,Paid Social,Premium
+C02782,2025-08-30,South East,Paid Search,Premium
+C02783,2025-04-21,Midlands,Affiliate,Premium
+C02784,2025-06-24,Midlands,Affiliate,Standard
+C02785,2025-05-08,South East,Organic Search,Standard
+C02786,2024-09-08,South East,Email,Standard
+C02787,2025-01-05,North East,Direct,Standard
+C02788,2024-06-16,Midlands,Direct,Standard
+C02789,2025-09-17,Wales,Direct,Standard
+C02790,2024-08-02,North West,Direct,Premium
+C02791,2024-04-10,North West,Email,Standard
+C02792,2024-04-28,Midlands,Affiliate,Standard
+C02793,2025-01-25,London,Paid Social,Standard
+C02794,2024-10-12,London,Paid Search,Standard
+C02795,2025-07-26,London,Organic Search,Standard
+C02796,2024-03-24,South West,Email,Standard
+C02797,2025-05-23,South East,Affiliate,Standard
+C02798,2024-02-10,London,Paid Search,Business
+C02799,2024-08-22,London,Organic Search,Premium
+C02800,2025-11-01,London,Direct,Premium
+C02801,2025-10-11,London,Email,Standard
+C02802,2024-03-23,London,Affiliate,Standard
+C02803,2024-12-07,South West,Paid Social,Standard
+C02804,2025-01-29,Wales,Email,Standard
+C02805,2025-02-18,Midlands,Paid Social,Premium
+C02806,2025-07-22,North West,Direct,Standard
+C02807,2024-08-02,London,Affiliate,Business
+C02808,2025-09-11,South West,Paid Social,Standard
+C02809,2025-03-21,Midlands,Email,Standard
+C02810,2025-11-19,North West,Affiliate,Standard
+C02811,2025-05-11,Wales,Affiliate,Standard
+C02812,2025-05-02,North West,Affiliate,Standard
+C02813,2025-08-25,London,Affiliate,Standard
+C02814,2025-01-08,North East,Paid Search,Standard
+C02815,2024-11-02,Midlands,Affiliate,Standard
+C02816,2024-09-14,South East,Email,Standard
+C02817,2024-09-17,South East,Organic Search,Standard
+C02818,2025-01-01,South West,Paid Social,Standard
+C02819,2025-01-12,London,Paid Social,Standard
+C02820,2024-01-16,South East,Direct,Premium
+C02821,2024-09-07,London,Paid Search,Standard
+C02822,2024-09-30,North West,Organic Search,Standard
+C02823,2024-01-09,South East,Organic Search,Premium
+C02824,2024-09-22,Wales,Organic Search,Standard
+C02825,2024-07-30,South West,Paid Search,Standard
+C02826,2025-01-22,North West,Direct,Standard
+C02827,2024-10-26,Midlands,Paid Social,Standard
+C02828,2024-02-21,North East,Paid Social,Premium
+C02829,2024-07-28,Midlands,Paid Social,Standard
+C02830,2025-01-26,United Kingdom,Paid Social,Standard
+C02831,2025-04-05,Midlands,Paid Social,Standard
+C02832,2024-04-13,London,Email,Standard
+C02833,2024-11-07,North East,Organic Search,Standard
+C02834,2025-10-05,Scotland,Organic Search,Premium
+C02835,2024-02-24,South West,Organic Search,Standard
+C02836,2024-05-03,Scotland,Organic Search,Standard
+C02837,2025-03-15,South East,Affiliate,Standard
+C02838,2025-10-25,North West,Organic Search,Standard
+C02839,2024-04-20,South West,Paid Social,Business
+C02840,2025-04-30,North West,Email,Standard
+C02841,2024-01-26,North West,Paid Search,Standard
+C02842,2024-02-10,London,Organic Search,Standard
+C02843,2025-01-08,North East,Affiliate,Standard
+C02844,2024-03-13,North West,Organic Search,Standard
+C02845,2024-08-24,Midlands,Organic Search,Standard
+C02846,2025-06-15,North East,Affiliate,Standard
+C02847,2024-12-07,North West,Organic Search,Standard
+C02848,2024-08-29,London,Paid Search,Standard
+C02849,2024-02-07,North West,Paid Search,Standard
+C02850,2024-12-13,London,Paid Social,Business
+C02851,2024-02-06,North West,Organic Search,Standard
+C02852,2025-06-15,South East,Paid Search,Standard
+C02853,2024-05-26,London,Paid Social,Premium
+C02854,2025-05-29,London,Organic Search,Standard
+C02855,2025-03-12,North West,Paid Search,Standard
+C02856,2024-11-11,North West,Paid Social,Standard
+C02857,2024-10-16,South East,Organic Search,Premium
+C02858,2024-07-19,London,Email,Standard
+C02859,2025-02-18,South East,Affiliate,Standard
+C02860,2024-12-01,London,Email,Standard
+C02861,2024-01-17,London,Paid Social,Premium
+C02862,2025-03-28,South West,Email,Standard
+C02863,2024-02-01,North West,Paid Search,Standard
+C02864,2025-11-18,Wales,Paid Search,Standard
+C02865,2025-08-29,South West,Organic Search,Standard
+C02866,2024-02-06,South West,Direct,Standard
+C02867,2025-07-31,Scotland,Organic Search,Standard
+C02868,2025-09-06,Scotland,Direct,Premium
+C02869,2024-09-29,London,Affiliate,Standard
+C02870,2024-12-30,North West,Affiliate,Standard
+C02871,2025-06-22,South West,Paid Search,Standard
+C02872,2025-01-01,Midlands,Paid Search,Standard
+C02873,2024-08-26,South East,Direct,Standard
+C02874,2024-09-15,North West,Paid Search,Standard
+C02875,2025-05-06,Scotland,Paid Search,Standard
+C02876,2025-02-22,North West,Paid Social,Premium
+C02877,2024-09-13,Wales,Paid Social,Standard
+C02878,2024-08-16,North West,Organic Search,Standard
+C02879,2025-08-30,Scotland,Direct,Standard
+C02880,2024-09-08,North East,Email,Business
+C02881,2025-10-20,Midlands,Paid Search,Standard
+C02882,2024-10-06,Scotland,Organic Search,Standard
+C02883,2025-10-17,South East,Affiliate,Standard
+C02884,2025-03-17,North West,Paid Social,Standard
+C02885,2025-10-26,North West,Paid Search,Standard
+C02886,2025-07-31,Scotland,Paid Search,Standard
+C02887,2025-06-12,Scotland,Paid Social,Standard
+C02888,2025-11-17,South West,Organic Search,Standard
+C02889,2025-09-23,South East,Paid Social,Standard
+C02890,2025-10-17,London,Organic Search,Standard
+C02891,2025-01-08,Scotland,Organic Search,Standard
+C02892,2025-06-22,South East,Organic Search,Business
+C02893,2024-11-06,South East,Organic Search,Standard
+C02894,2025-09-18,South West,Paid Social,Premium
+C02895,2024-02-11,Scotland,Affiliate,Premium
+C02896,2025-01-15,Scotland,Direct,Standard
+C02897,2025-10-23,South East,Organic Search,Premium
+C02898,2024-08-25,London,Paid Search,Business
+C02899,2025-07-30,Scotland,Direct,Premium
+C02900,2024-11-14,North West,Email,Standard
+C02901,2024-11-16,South East,Paid Search,Standard
+C02902,2025-05-13,London,Paid Social,Business
+C02903,2024-11-03,South East,Paid Social,Premium
+C02904,2024-06-21,Midlands,Affiliate,Standard
+C02905,2025-01-19,Scotland,Paid Social,Standard
+C02906,2025-03-02,North West,Affiliate,Business
+C02907,2024-11-08,South East,Email,Standard
+C02908,2024-02-05,Scotland,Organic Search,Standard
+C02909,2025-10-21,South East,Paid Social,Standard
+C02910,2024-01-17,Midlands,Direct,Standard
+C02911,2025-01-18,London,Paid Social,Business
+C02912,2025-06-17,London,Email,Premium
+C02913,2025-01-21,London,Paid Search,Standard
+C02914,2025-04-05,South East,Paid Social,Standard
+C02915,2025-04-20,London,Email,Standard
+C02916,2025-02-12,London,Organic Search,Standard
+C02917,2025-05-10,North West,Paid Social,Standard
+C02918,2024-02-29,London,Paid Search,Standard
+C02919,2024-02-21,Scotland,Paid Social,Standard
+C02920,2024-03-12,Scotland,Organic Search,Premium
+C02921,2025-11-19,Scotland,Email,Premium
+C02922,2024-02-22,North West,Paid Social,Standard
+C02923,2024-06-23,South West,Paid Social,Standard
+C02924,2025-08-04,South West,Paid Social,Standard
+C02925,2024-10-30,North East,Email,Standard
+C02926,2024-08-17,London,Paid Social,Premium
+C02927,2024-04-30,South West,Affiliate,Business
+C02928,2024-05-26,South East,Affiliate,Standard
+C02929,2024-05-28,South East,Paid Search,Standard
+C02930,2024-11-21,London,Email,Standard
+C02931,2024-12-02,Midlands,Paid Search,Standard
+C02932,2025-04-01,Wales,Paid Social,Standard
+C02933,2024-10-02,Scotland,Direct,Premium
+C02934,2024-01-23,South East,Organic Search,Standard
+C02935,2025-03-31,Scotland,Email,Premium
+C02936,2024-01-04,South West,Paid Social,Premium
+C02937,2025-08-21,London,Organic Search,Premium
+C02938,2024-11-17,Scotland,Email,Premium
+C02939,2024-02-11,North East,Paid Search,Premium
+C02940,2025-01-04,Scotland,Paid Social,Standard
+C02941,2025-11-05,London,Paid Social,Standard
+C02942,2025-07-14,South West,Direct,Standard
+C02943,2024-03-25,Midlands,Email,Standard
+C02944,2025-08-02,South East,Email,Premium
+C02945,2025-04-20,North West,Direct,Standard
+C02946,2025-02-22,Wales,Direct,Premium
+C02947,2025-05-11,South East,Direct,Premium
+C02948,2024-11-11,London,Direct,Standard
+C02949,2025-01-21,Midlands,Organic Search,Premium
+C02950,2024-10-11,South East,Direct,Standard
+C02951,2025-01-13,South West,Affiliate,Standard
+C02952,2024-01-14,Wales,Affiliate,Premium
+C02953,2025-09-28,Scotland,Paid Social,Standard
+C02954,2025-09-20,Midlands,Organic Search,Premium
+C02955,2025-01-28,North West,Affiliate,Standard
+C02956,2024-11-26,Scotland,Email,Standard
+C02957,2024-08-26,South East,Paid Search,Standard
+C02958,2024-11-14,North East,Email,Premium
+C02959,2024-09-21,South East,Organic Search,Premium
+C02960,2024-06-23,Midlands,Affiliate,Standard
+C02961,2025-06-02,North West,Paid Social,Premium
+C02962,2024-02-21,South East,Email,Premium
+C02963,2024-07-04,South West,Paid Social,Premium
+C02964,2024-07-11,Wales,Affiliate,Standard
+C02965,2025-11-13,London,Organic Search,Standard
+C02966,2025-11-03,South West,Organic Search,Premium
+C02967,2025-03-26,North East,Paid Social,Premium
+C02968,2024-06-20,North East,Affiliate,Standard
+C02969,2024-06-08,Midlands,Paid Search,Standard
+C02970,2024-06-03,North West,Organic Search,Standard
+C02971,2025-08-29,London,Email,Premium
+C02972,2024-02-17,London,Paid Search,Standard
+C02973,2025-04-02,Midlands,Email,Standard
+C02974,2024-01-02,North West,Paid Social,Standard
+C02975,2025-06-06,Midlands,Paid Search,Standard
+C02976,2024-12-03,North East,Direct,Standard
+C02977,2025-10-03,South East,Paid Social,Standard
+C02978,2025-05-14,North West,Paid Social,Standard
+C02979,2025-02-17,Scotland,Paid Search,Premium
+C02980,2025-06-04,South East,Paid Social,Standard
+C02981,2024-05-07,North East,Paid Search,Standard
+C02982,2024-12-30,London,Organic Search,Business
+C02983,2024-06-05,North West,Organic Search,Standard
+C02984,2025-10-02,London,Direct,Standard
+C02985,2025-10-04,Scotland,Paid Social,Standard
+C02986,2024-05-28,London,Paid Search,Standard
+C02987,2024-02-17,Midlands,Affiliate,Standard
+C02988,2024-03-01,South East,Direct,Standard
+C02989,2024-11-08,South East,Paid Social,Premium
+C02990,2025-08-20,North West,Paid Search,Standard
+C02991,2025-03-18,South West,Email,Standard
+C02992,2025-11-12,Scotland,Organic Search,Standard
+C02993,2025-03-05,South East,Organic Search,Standard
+C02994,2024-10-18,London,Direct,Business
+C02995,2024-09-11,South East,Affiliate,Premium
+C02996,2024-08-11,London,Affiliate,Premium
+C02997,2024-09-26,Scotland,Paid Search,Standard
+C02998,2025-10-13,South East,Email,Standard
+C02999,2024-10-11,South East,Paid Search,Standard
+C03000,2025-04-30,Midlands,Email,Standard

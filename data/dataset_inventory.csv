@@ -1,0 +1,9 @@
+file,rows,columns
+customers.csv,3000,5
+products.csv,60,6
+orders.csv,10500,9
+order_items.csv,16901,6
+supplier_cost_history.csv,1440,4
+marketing_campaigns.csv,144,13
+inventory_snapshots.csv,43860,4
+customer_support.csv,4200,7
