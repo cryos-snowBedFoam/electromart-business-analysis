@@ -56,6 +56,10 @@ The complete Power BI files are available here:
 - [Power BI report (.pbix)](power_bi/ElectroMart_Dashboard.pbix)
 - [Dashboard export (.pdf)](power_bi/ElectroMart_Dashboard.pdf)
 
+The supporting Excel analysis workbook is also available:
+
+- [Excel analysis workbook (.xlsx)](excel/ElectroMart_Excel_Analysis.xlsx)
+
 ## 4. Key Business Findings
 
 The analysis identified several important changes between 2024 and 2025.
@@ -91,7 +95,7 @@ These recommendations identify areas for management action and further investiga
 
 ## 6. Data and Methodology
 
-The project uses a relational dataset covering:
+The project uses a synthetic relational dataset representing a fictional UK electronics retailer. It covers January 2024 to December 2025 and consists of eight interconnected datasets:
 
 - Customers
 - Products
@@ -106,7 +110,12 @@ The SQL analysis is organised into 29 scripts covering sales, profitability, cus
 
 The Power BI model uses relationships between dimension and fact tables, with DAX measures for key business metrics.
 
-For further details, see the [Data Dictionary](documentation/README_data_dictionary.md).
+The dataset was designed to support practical business analysis, including time-based comparisons, profitability analysis, marketing performance and operational monitoring.
+
+For further details, see:
+
+- [Data Dictionary](documentation/README_data_dictionary.md)
+- [Synthetic Data Generation Assumptions](documentation/DATA_GENERATION_ASSUMPTIONS.md)
 
 ## 7. Data Quality and Limitations
 
@@ -128,13 +137,17 @@ All data in this project is fictional and created for portfolio and learning pur
 electromart-business-analysis/
 ├── data/                 # Source CSV datasets
 ├── database/             # SQL Server database backup
-├── documentation/        # Data dictionary
+├── documentation/
+│   ├── DATA_GENERATION_ASSUMPTIONS.md
+│   └── README_data_dictionary.md
+├── excel/                # Excel analysis workbook
 ├── power_bi/
 │   ├── screenshots/      # Dashboard previews
 │   ├── ElectroMart_Dashboard.pbix
 │   └── ElectroMart_Dashboard.pdf
 ├── report/               # Business performance report
 ├── sql/                  # 29 analytical SQL scripts
+├── .gitignore
 └── README.md
 ```
 

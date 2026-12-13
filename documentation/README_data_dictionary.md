@@ -36,5 +36,7 @@ orders 1—many customer_support
 marketing_campaigns 1—many orders (via campaign_id; an order can have no campaign attribution)
 
 ## Training notes
-The data contains a small number of intentional data-quality issues, such as inconsistent region labels and missing operational timestamps/fields. Investigate them rather than automatically correcting them.
+
+The dataset contains some observed data-quality issues, such as inconsistent region labels and missing operational timestamps or fields. Investigate these issues rather than automatically correcting them; their origin should not be assumed without evidence.
+
 Some unusual values may be legitimate business observations. Always inspect the context before treating a value as an error.
