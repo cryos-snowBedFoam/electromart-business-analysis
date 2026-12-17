@@ -1,2 +1,5 @@
 # Microsoft Excel temporary lock files
 ~$*
+
+# Excel backup workbooks
+*_Backup.xlsx

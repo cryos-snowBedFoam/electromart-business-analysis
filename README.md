@@ -8,6 +8,8 @@ ElectroMart is a fictional UK electronics retailer. This project analyses its bu
 
 The objective is to turn business data into actionable insights for four key stakeholders: the CEO, Finance Manager, Marketing Manager and Operations Manager.
 
+The project originated from a management concern: despite revenue growth of 23.08% between 2024 and 2025, gross profit declined by 25.82% and gross profit margin fell from 21.23% to 12.80%. Management requested an investigation into the factors behind this deterioration and recommendations to support sustainable, profitable growth.
+
 The analysis covers:
 
 - Sales performance and revenue trends
@@ -23,7 +25,7 @@ The analysis covers:
 | SQL Server / SSMS | Database management and analytical queries |
 | SQL | Data analysis, aggregations, joins and business metrics |
 | Power BI | Data modelling, DAX measures and interactive dashboards |
-| Excel | Supporting data inspection and preparation |
+| Excel | Power Query data preparation, PivotTables, PivotCharts and business analysis |
 | Git / GitHub | Version control and project documentation |
 
 ## 3. Power BI Dashboard
@@ -59,6 +61,12 @@ The complete Power BI files are available here:
 The supporting Excel analysis workbook is also available:
 
 - [Excel analysis workbook (.xlsx)](excel/ElectroMart_Excel_Analysis.xlsx)
+
+### Excel Analysis
+
+Excel was introduced as an additional analytical tool, extending the project beyond SQL Server and Power BI. Power Query was used to combine multiple source tables into a consolidated item-level `Sales_Analysis` table and prepare the data for further analysis.
+
+The Excel workbook currently covers financial performance and customer analytics, using PivotTables, PivotCharts and an interactive dashboard. Further analysis of marketing, operations, inventory and customer support is planned.
 
 ## 4. Key Business Findings
 
